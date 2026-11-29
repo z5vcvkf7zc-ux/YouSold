@@ -58,7 +58,7 @@
       "feedbackPct": 100.0,
       "feedbackCount": 2518
     },
-    "itemWebUrl": "https://www.ebay.com/itm/227617319524?_skw=sealed+new+xbox+series+x+console&hash=item34ff0caa64:g:ep0AAeSwMbpq-zXZ",
+    "itemWebUrl": "https://www.ebay.com/itm/227617319524?_skw=sealed+new+xbox+series+x+console&hash=item34ff0caa64:g:ep0AAeSwMbpq-zXZ&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7m%2Fh2Ld9JtHxIw9F33dwgz9RD5xI4Bg1TD4ERYNwNQMvOGyt1bm%2FFwuNGgptbD4QifDnPaod8hy0F6KeKALXXXYoA5WHohUW9HXHYdhOyDw4xoCkubQdV9Xdki31UHtVkuoCHpFMmfyvA%2Ft22MSn7%2BtCF7prk9K46QviapheEqb9UIRGHdi4%2BFCx6oh8r19Nd5Zt4SUKeVBWUxWizZdTgn2O0A4fxY9SQYKgLqQSEqRiJivCUPGD8334f%2BQEarELPeEc05dreBIy3c7fBatDBKSiMHqQphb9V088ZUBwGOpsWKTqgYVGQO0mdiC%2BC2NUsI%3D",
     "clusterMedian": 2424.99,
     "spreadPct": 0.175,
     "marginPct": -0.028,
@@ -164,6 +164,30 @@
     "sellerOk": true
   },
   {
+    "id": "v1|336921542876|0",
+    "title": "Sony PlayStation 5 PS5 Disc Console Slim 1TB - New Sealed",
+    "category": "Consoles",
+    "price": 800.0,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": true,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 100.0,
+      "feedbackCount": 548
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/336921542876?_skw=sealed+new+sony+playstation+5+slim+console&hash=item4e7216c0dc:g:GR0AAeSwSI1rC42y",
+    "clusterMedian": 890.0,
+    "spreadPct": 0.101,
+    "marginPct": -0.122,
+    "margin": -105.7,
+    "signals": [
+      "below_cluster",
+      "best_offer"
+    ],
+    "sellerOk": true
+  },
+  {
     "id": "v1|820071258672|0",
     "title": "!!BRAND NEW SEALED!!Sony PS5 Slim Blu-Ray Edition 1TB Video Game Console - White",
     "category": "Consoles",
@@ -199,11 +223,34 @@
       "feedbackPct": 100.0,
       "feedbackCount": 378
     },
-    "itemWebUrl": "https://www.ebay.com/itm/820411466098?_skw=sealed+new+xbox+series+x+console&hash=itembf04558172:g:kJMAAeSweXhrC4Yh&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mJ3d9z61Sw9Z536eVQ%2BBZ7y4NXDX2m%2F5sQ6t4K5UHpdE9%2BsvM9ltojhiT3rn3mwVmxQVm2EQtjNSs%2FHQewIBvnO87D58rGOrGW3ZDY9kPrUK8E78lu2sjNW7jPRYPDeb3IGai5%2BljC0PKmflEKmYZKHJ1T2WnXdOLEv7pFdw%2Fabt%2BUnttWfVp51x02D3An2CJ6mbmzC1rxrC8uZ%2BJHdj8rUguSzjDpnOEZDq7r0eaG401UNKVNxnElWPiNAFif1UkNV5ldl9%2FScQRNMWEJXb1s9TKlFKBgL6ro9t6gSOkkDpiCFs2FlY0TpM%2BrsBHp89M%3D",
+    "itemWebUrl": "https://www.ebay.com/itm/820411466098?_skw=sealed+new+xbox+series+x+console&hash=itembf04558172:g:kJMAAeSweXhrC4Yh&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mJ3d9z61Sw9Z536eVQ%2BBZ7y4NXDX2m%2F5sQ6t4K5UHpdE9%2BsvM9ltojhiT3rn3mwVmxQVm2EQtjNSs%2FHQewIBvnO87D58rGOrGW3ZDY9kPrUK8E78lu2sjNW7jPRYPDeb1z8O1dBpp2JCvgXPgUx6FamU%2Bxu7PFMeAzdGM6i3FbHpJuVivVH8XrsvkJZZlDwWfyF4bDIl7PcmL6U766%2BZObfLXLzG0OLMELKDmRqqRz5yp2NUAqGqWuXcQ5FzbPymalCzJGqfqA9ys5UnApArdfVUcM7iDGioQvTagEwWgn081Ot5Lyw5eCmc6M1IoWK8E%3D",
     "clusterMedian": 1832.66,
     "spreadPct": 0.072,
     "marginPct": -0.138,
     "margin": -253.09,
+    "signals": [
+      "best_offer"
+    ],
+    "sellerOk": true
+  },
+  {
+    "id": "v1|900131434691|0",
+    "title": "NEW Sony PlayStation 5 PS5 Slim 1TB Disc Edition CFI-2115 Factory Sealed",
+    "category": "Consoles",
+    "price": 930.0,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": true,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 98.4,
+      "feedbackCount": 132
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/900131434691?_skw=sealed+new+sony+playstation+5+slim+console&hash=itemd19403b0c3:g:nZkAAeSwHSNrC--N",
+    "clusterMedian": 999.98,
+    "spreadPct": 0.07,
+    "marginPct": -0.149,
+    "margin": -149.77,
     "signals": [
       "best_offer"
     ],
@@ -222,36 +269,12 @@
       "feedbackPct": 0.0,
       "feedbackCount": 0
     },
-    "itemWebUrl": "https://www.ebay.com/itm/366807782420?_skw=sealed+new+xbox+series+x+console&hash=item5567729414:g:M5oAAeSwJWJq90LO&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nNVrg%2Fm07jiJz5qvgFDtp03HeJEllD03rwK%2BZ5E9EVSYIJS%2Fr2Ajim4iWKVIUEB9SOe%2FJOVtoxzKUmCQPr0EO4fF18mwm5ullP2B5SGhQGTgSlUgmy6dslh9QFKnr8GXtJN%2FKPFPF8py2yJbrJ2ssMB8Z3m3YzhjFBWcLcKYTitckbiqzjZw1pID%2Fm%2FBRM6Du33w6ddAwKnKfXXrVsMw2bVkRSK53BzxX%2BJdB0B1LLFvaAQ45x982YkXgPzUB6O50UtTKlv9DWvLYiVgaeK3qRF%2FRhXYuhq28V2X6yuq7aioGyah0Azph58x413F6%2BWTk%3D",
+    "itemWebUrl": "https://www.ebay.com/itm/366807782420?_skw=sealed+new+xbox+series+x+console&hash=item5567729414:g:M5oAAeSwJWJq90LO&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nNVrg%2Fm07jiJz5qvgFDtp03HeJEllD03rwK%2BZ5E9EVSYIJS%2Fr2Ajim4iWKVIUEB9SOe%2FJOVtoxzKUmCQPr0EO4fF18mwm5ullP2B5SGhQGTgSlUgmy6dslh9QFKnr8GXudUfJ2%2FwSHVm7AiXFcHK8aA73DidQHeVofS4LG6a3rTOvXXfIPzbE6TjzkYCaIdmj6g7%2Feg6mG%2Fa9jPrIhi0rH3ecCXPtavRJnvxwKscERsyVcQrk8E7NAOc6enWRLtU2%2FyG80I1gMVHoLct0johZ14DHwFGkJ2tBbyWidlxl7HIYp%2BRMkmbeEuSxn3XOVqYk%3D",
     "clusterMedian": 1700.0,
     "spreadPct": 0.059,
     "marginPct": -0.151,
     "margin": -261.0,
     "signals": [],
-    "sellerOk": false
-  },
-  {
-    "id": "v1|185223422700|0",
-    "title": "apple airpods pro new in box sealed",
-    "category": "Apple Accessories",
-    "price": 170.0,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": true,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 100.0,
-      "feedbackCount": 43
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/185223422700?_skw=sealed+new+airpods+pro&hash=item2b202d22ec:g:zt8AAOSw-W5hvAo0",
-    "clusterMedian": 200.0,
-    "spreadPct": 0.15,
-    "marginPct": -0.151,
-    "margin": -28.75,
-    "signals": [
-      "below_cluster",
-      "best_offer"
-    ],
     "sellerOk": false
   },
   {
@@ -302,29 +325,6 @@
     "sellerOk": true
   },
   {
-    "id": "v1|117261632869|0",
-    "title": "Milwaukee 2695-25CX M18 18V Cordless 5 Tool Combo Kit BRAND NEW",
-    "category": "Power Tools",
-    "price": 419.95,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": true,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 100.0,
-      "feedbackCount": 1226
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/117261632869?_skw=sealed+new+milwaukee+tool+combo&hash=item1b4d568565:g:yAMAAeSwripqOEfQ",
-    "clusterMedian": 459.97,
-    "spreadPct": 0.087,
-    "marginPct": -0.155,
-    "margin": -71.27,
-    "signals": [
-      "best_offer"
-    ],
-    "sellerOk": true
-  },
-  {
     "id": "v1|227635716091|0",
     "title": "Apple AirPods Pro 3 MFHP4LL/A USB-C MagSafe Case ANC Brand New Factory Sealed",
     "category": "Apple Accessories",
@@ -335,7 +335,7 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 99.8,
-      "feedbackCount": 2637
+      "feedbackCount": 2639
     },
     "itemWebUrl": "https://www.ebay.com/itm/227635716091?_skw=sealed+new+airpods+pro&hash=item3500255ffb:g:Ws4AAeSwqQZrCf5R",
     "clusterMedian": 172.67,
@@ -360,59 +360,13 @@
       "feedbackPct": 99.4,
       "feedbackCount": 335
     },
-    "itemWebUrl": "https://www.ebay.com/itm/206631709754?_skw=sealed+new+milwaukee+tool+combo&hash=item301c35ac3a:g:38UAAeSw69xq0nt~&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lOmgNIhivx9MimSzL3DrwJ7BL7VemJQp5kEqXfa02H9Rrukt%2FkdU94RiG02Tm3up5Gl57FQYTCC9bscBWlbcjz15bITAm6yNwraGOz5BjfLHBCWzXvviFx44c%2F7xBJx9eVRSuQ6by2sfZQeHUzQ5ov67hSEtg5bTWrhUr8asodKuopEt2uwFpoyhuJwGgUBhNbmTc3atiuDILknU%2BUudNDHK5M4zSUqJNSulyIEUa8fTLqa6hfaxE4KVeiz3bnxdxSi8zhjwkzZSPk4BhKC%2B6aaIfnpV2X99ya63HBlGfdFwTNR38c7up8UgtfLxfewyU%3D",
+    "itemWebUrl": "https://www.ebay.com/itm/206631709754?_skw=sealed+new+milwaukee+tool+combo&hash=item301c35ac3a:g:38UAAeSw69xq0nt~&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lOmgNIhivx9MimSzL3DrwJ7BL7VemJQp5kEqXfa02H9Rrukt%2FkdU94RiG02Tm3up5Gl57FQYTCC9bscBWlbcjz15bITAm6yNwraGOz5BjfLHBCWzXvviFx44c%2F7xBJx9cXM4bOg2asnvWsOBqul6nA%2B0xuj2YtC2E85lKFRbBdxk7WRgr4hS1DKyrKVCq1TCOBHmt2vGw0BOWeMvhXheqMiECiZWsJlHS3%2B9Z88u9vv9J88rd3%2Bg2NRRtmnQ2fDpAqJlNUhKM5i9WVI5dDbDBeuvQX3u7AQlPKKgbNJqOgtCQjSmsXAVkqa6QEqkxO1vE%3D",
     "clusterMedian": 437.5,
     "spreadPct": 0.086,
     "marginPct": -0.158,
     "margin": -69.38,
     "signals": [],
     "sellerOk": true
-  },
-  {
-    "id": "v1|880160616374|0",
-    "title": "NEW Sony PlayStation 5 PS5 Slim 1TB Disc Edition CFI-2115 Factory Sealed",
-    "category": "Consoles",
-    "price": 949.99,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": true,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 100.0,
-      "feedbackCount": 61
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/880160616374?_skw=sealed+new+sony+playstation+5+slim+console&hash=itemcceda92fb6:g:hB0AAeSwFAFrC2jo",
-    "clusterMedian": 999.98,
-    "spreadPct": 0.05,
-    "marginPct": -0.166,
-    "margin": -171.26,
-    "signals": [
-      "best_offer"
-    ],
-    "sellerOk": true
-  },
-  {
-    "id": "v1|800932190981|0",
-    "title": "Milwaukee M18 18V Cordless Combo Kit 8-Tool with 3 Batteries, Charger, Bag",
-    "category": "Power Tools",
-    "price": 785.0,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": true,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 100.0,
-      "feedbackCount": 8
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/800932190981?_skw=sealed+new+milwaukee+tool+combo&hash=itemba7b475b05:g:QSQAAeSwdDpqHlIO&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kcTSpgnpebJ7uaj%2FM9F5pRxz%2FRvdBDS2qy5AnPQf5MuagvrWOChyE63Bu91bh4DuStP1j5HerZJ3S38XFat9FOtfDBMZtfjkSAF6%2F81FWi%2B4iR3od2rTdqNunCEF0nTF8fSegjFs9hJDP6Pi2kd9T8ymYqnyhCe6oScqY7U2%2Fzx4hhzRFVGqC%2FL8RzHGCY1kPg8awtNG2s089mvOZj6L%2Bf63VC1vd8hKiTJxlG1ejh4sGV58tvJ0q0MgbOD4Ym8%2FrwI3nfK5eduC0Sdv1W%2BsYfjbEvjtSFjt9OhWcSpccVgO0iSs1eI5ocPMRP1X5HYIg%3D",
-    "clusterMedian": 807.0,
-    "spreadPct": 0.027,
-    "marginPct": -0.19,
-    "margin": -161.78,
-    "signals": [
-      "best_offer"
-    ],
-    "sellerOk": false
   },
   {
     "id": "v1|257874639747|0",
@@ -432,71 +386,6 @@
     "spreadPct": 0.013,
     "marginPct": -0.191,
     "margin": -335.68,
-    "signals": [],
-    "sellerOk": true
-  },
-  {
-    "id": "v1|165384653323|0",
-    "title": "Apple AirPods Pro NEW IN BOX SEALED",
-    "category": "Apple Accessories",
-    "price": 179.0,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": false,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 0.0,
-      "feedbackCount": 10
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/165384653323?_skw=sealed+new+airpods+pro&hash=item2681b18a0b:g:hdoAAOSwg0hiL9r~",
-    "clusterMedian": 200.0,
-    "spreadPct": 0.105,
-    "marginPct": -0.192,
-    "margin": -38.42,
-    "signals": [
-      "below_cluster"
-    ],
-    "sellerOk": false
-  },
-  {
-    "id": "v1|860183718352|0",
-    "title": "MICROSOFT XBOX SERIES X 1TB VIDEO GAME CONSOLE  BLACK *IN SEALED",
-    "category": "Consoles",
-    "price": 1220.0,
-    "condition": "New",
-    "listingType": "Auction",
-    "bestOffer": false,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 0.0,
-      "feedbackCount": 0
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/860183718352?_skw=sealed+new+xbox+series+x+console&hash=itemc846f1e9d0:g:kHkAAeSwIIJrCkUv",
-    "clusterMedian": 1235.0,
-    "spreadPct": 0.012,
-    "marginPct": -0.195,
-    "margin": -257.05,
-    "signals": [],
-    "sellerOk": false
-  },
-  {
-    "id": "v1|137970020051|0",
-    "title": "PS5 SLIM Digital Edition 825GB Console (BRAND NEW) Sealed - SHIPS FAST \u2708\ufe0f\ud83d\udfe9",
-    "category": "Consoles",
-    "price": 754.54,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": false,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 100.0,
-      "feedbackCount": 457
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/137970020051?_skw=sealed+new+sony+playstation+5+slim+console&hash=item201fa76ed3:g:p18AAeSwkeRrCqWL",
-    "clusterMedian": 769.98,
-    "spreadPct": 0.02,
-    "marginPct": -0.197,
-    "margin": -161.24,
     "signals": [],
     "sellerOk": true
   },
@@ -524,6 +413,30 @@
     "sellerOk": false
   },
   {
+    "id": "v1|185223422700|0",
+    "title": "apple airpods pro new in box sealed",
+    "category": "Apple Accessories",
+    "price": 170.0,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": true,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 100.0,
+      "feedbackCount": 43
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/185223422700?_skw=sealed+new+airpods+pro&hash=item2b202d22ec:g:zt8AAOSw-W5hvAo0",
+    "clusterMedian": 189.5,
+    "spreadPct": 0.103,
+    "marginPct": -0.199,
+    "margin": -37.88,
+    "signals": [
+      "below_cluster",
+      "best_offer"
+    ],
+    "sellerOk": false
+  },
+  {
     "id": "v1|227614834808|0",
     "title": "Apple AirPods Pro 3 - sealed",
     "category": "Apple Accessories",
@@ -537,10 +450,10 @@
       "feedbackCount": 147
     },
     "itemWebUrl": "https://www.ebay.com/itm/227614834808?_skw=sealed+new+airpods+pro&hash=item34fee6c078:g:KfgAAeSwIkNq-R9X",
-    "clusterMedian": 199.5,
-    "spreadPct": 0.098,
-    "marginPct": -0.198,
-    "margin": -39.94,
+    "clusterMedian": 199.0,
+    "spreadPct": 0.095,
+    "marginPct": -0.2,
+    "margin": -40.37,
     "signals": [
       "best_offer"
     ],
@@ -578,7 +491,7 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 100.0,
-      "feedbackCount": 2654
+      "feedbackCount": 2656
     },
     "itemWebUrl": "https://www.ebay.com/itm/128210725689?_skw=sealed+new+xbox+series+x+console&hash=item1dd9f46b39:g:ohkAAeSw9GBrAyQD",
     "clusterMedian": 1033.44,
@@ -587,6 +500,69 @@
     "margin": -225.88,
     "signals": [],
     "sellerOk": true
+  },
+  {
+    "id": "v1|860183718847|0",
+    "title": "MICROSOFT XBOX SERIES X 1TB VIDEO GAME CONSOLE  BLACK  IN SEALED",
+    "category": "Consoles",
+    "price": 1220.0,
+    "condition": "New",
+    "listingType": "Auction",
+    "bestOffer": false,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 0.0,
+      "feedbackCount": 0
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/860183718847?_skw=sealed+new+xbox+series+x+console&hash=itemc846f1ebbf:g:kHkAAeSwIIJrCkUv",
+    "clusterMedian": 1220.0,
+    "spreadPct": 0.0,
+    "marginPct": -0.205,
+    "margin": -270.1,
+    "signals": [],
+    "sellerOk": false
+  },
+  {
+    "id": "v1|860183716314|0",
+    "title": "MICROSOFT XBOX SERIES X 1TB VIDEO GAME CONSOLE - BLACK *IN SEALED*",
+    "category": "Consoles",
+    "price": 1220.0,
+    "condition": "New",
+    "listingType": "Auction",
+    "bestOffer": false,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 0.0,
+      "feedbackCount": 0
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/860183716314?_skw=sealed+new+xbox+series+x+console&hash=itemc846f1e1da:g:kHkAAeSwIIJrCkUv",
+    "clusterMedian": 1220.0,
+    "spreadPct": 0.0,
+    "marginPct": -0.205,
+    "margin": -270.1,
+    "signals": [],
+    "sellerOk": false
+  },
+  {
+    "id": "v1|860183718352|0",
+    "title": "MICROSOFT XBOX SERIES X 1TB VIDEO GAME CONSOLE  BLACK *IN SEALED",
+    "category": "Consoles",
+    "price": 1220.0,
+    "condition": "New",
+    "listingType": "Auction",
+    "bestOffer": false,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 0.0,
+      "feedbackCount": 0
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/860183718352?_skw=sealed+new+xbox+series+x+console&hash=itemc846f1e9d0:g:kHkAAeSwIIJrCkUv",
+    "clusterMedian": 1220.0,
+    "spreadPct": 0.0,
+    "marginPct": -0.205,
+    "margin": -270.1,
+    "signals": [],
+    "sellerOk": false
   },
   {
     "id": "v1|257831792802|0",
@@ -612,27 +588,6 @@
     "sellerOk": false
   },
   {
-    "id": "v1|227637204726|0",
-    "title": "Sony PlayStation 5 PS5 Slim 1TB Disc Edition CFI-2115 Brand New Factory Sealed!!",
-    "category": "Consoles",
-    "price": 999.98,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": false,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 100.0,
-      "feedbackCount": 388
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/227637204726?_skw=sealed+new+sony+playstation+5+slim+console&hash=item35003c16f6:g:BhQAAeSwL3JrC0jx",
-    "clusterMedian": 999.98,
-    "spreadPct": 0.0,
-    "marginPct": -0.208,
-    "margin": -225.0,
-    "signals": [],
-    "sellerOk": true
-  },
-  {
     "id": "v1|267855448090|0",
     "title": "Sony PlayStation 5 PS5 Slim 1TB Disc Edition CFI-2115 Brand New Factory Sealed",
     "category": "Consoles",
@@ -653,6 +608,27 @@
     "signals": [
       "best_offer"
     ],
+    "sellerOk": true
+  },
+  {
+    "id": "v1|227637204726|0",
+    "title": "Sony PlayStation 5 PS5 Slim 1TB Disc Edition CFI-2115 Brand New Factory Sealed!!",
+    "category": "Consoles",
+    "price": 999.98,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": false,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 100.0,
+      "feedbackCount": 388
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/227637204726?_skw=sealed+new+sony+playstation+5+slim+console&hash=item35003c16f6:g:BhQAAeSwL3JrC0jx",
+    "clusterMedian": 999.98,
+    "spreadPct": 0.0,
+    "marginPct": -0.208,
+    "margin": -225.0,
+    "signals": [],
     "sellerOk": true
   },
   {
@@ -712,7 +688,7 @@
       "feedbackPct": 96.5,
       "feedbackCount": 53
     },
-    "itemWebUrl": "https://www.ebay.com/itm/820248890910?_skw=sealed+new+milwaukee+tool+combo&hash=itembefaa4ce1e:g:1RYAAeSwJlJq06HU&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nIY0fek7gISi4kYUlAGw8F1WZcHd2OQv4Rd%2Fv1N3qwLi4Oa46Z5BvEGEgF1dncF4vvO8aVk0XCdZlfnW3aI5ehcohbSwCSQmw2vxAwLs8H8o6eHRh5oawQiXGFPCeAyGvCjZGWuft9JQYQM%2FgVZklcbb0x3L2Hrtz7kNwdIL8Dh9UMjQuBQ0twSX4SFBKx7gZpwORtAYCCnRYNYqNTnElBVyj6n5ekcVoIogFCEDNvDfTRTIPInkouZ2uKj3R1fHrTu0glQxA28hWvEE2CeT7ijkKJHn1433z%2FIOtNL5vIg9reTuP4lB0AvPkfnecljkg%3D",
+    "itemWebUrl": "https://www.ebay.com/itm/820248890910?_skw=sealed+new+milwaukee+tool+combo&hash=itembefaa4ce1e:g:1RYAAeSwJlJq06HU&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nIY0fek7gISi4kYUlAGw8F1WZcHd2OQv4Rd%2Fv1N3qwLi4Oa46Z5BvEGEgF1dncF4vvO8aVk0XCdZlfnW3aI5ehcohbSwCSQmw2vxAwLs8H8o6eHRh5oawQiXGFPCeAyGvGs5BblSDrgaQUHouX8DZhAyuPSF9wSpZHfe0S8ZEiCpWjSz1zQ0FyuxVH6YT89ruC2X9ebNnEL1CukIzN4wszUsoqjZqu86Am44mgcGnL0B%2F3p161o55Ghdt%2B0rVlfdX1KpCmWSUvvGoEze%2BXBuBXIIcC8SsMWeO7ZFE48T3T4sYJme%2Fb%2FARm%2BeUm6LPOZpQ%3D",
     "clusterMedian": 235.0,
     "spreadPct": 0.064,
     "marginPct": -0.213,
@@ -721,29 +697,6 @@
       "best_offer"
     ],
     "sellerOk": false
-  },
-  {
-    "id": "v1|206725031328|0",
-    "title": "MICROSOFT XBOX SERIES X 1TB VIDEO GAME CONSOLE - BLACK *IN SEALED*",
-    "category": "Consoles",
-    "price": 1250.0,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": true,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 100.0,
-      "feedbackCount": 137
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/206725031328?_skw=sealed+new+xbox+series+x+console&hash=item3021c5a5a0:g:jm8AAeSwjwxrBccJ",
-    "clusterMedian": 1235.0,
-    "spreadPct": -0.012,
-    "marginPct": -0.214,
-    "margin": -289.3,
-    "signals": [
-      "best_offer"
-    ],
-    "sellerOk": true
   },
   {
     "id": "v1|256575479274|0",
@@ -781,7 +734,7 @@
       "feedbackPct": 100.0,
       "feedbackCount": 23
     },
-    "itemWebUrl": "https://www.ebay.com/itm/860147814298?_skw=sealed+new+dewalt+drill+kit&hash=itemc844ce0f9a:g:mPcAAeSwh7Fq-pZp&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lLfyjWwCU2gadrhwfrt6k%2BGDvfDRkg%2FSY%2B4eGa2pVg99OaYGkeHbM76NY1YeaXhJ9Cgu2nEtErBzqsfU3B6bSF8c%2FTB36aY4Blp1tfzQmxu4pX56VcTRA5%2BucRuZC%2B8QC2ssLvrsw2ZSaA5dxmlzY2mNggskcNE%2F3FqFmdSuHJDoSkO%2Bdfj6JTc%2BCPazfArjiagl0AVV2d95Szh4C0USKeHGJW%2FqbOItp04n0OSt3dWTtJxJmphi6QY9XqIDtbjofhRGxYbYhnHMyIrEFERjhxtYGZFoWIXSU79D6e7lJYMZjc3h%2BW6wZ7q47B%2F5PQZ6E%3D",
+    "itemWebUrl": "https://www.ebay.com/itm/860147814298?_skw=sealed+new+dewalt+drill+kit&hash=itemc844ce0f9a:g:mPcAAeSwh7Fq-pZp&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lLfyjWwCU2gadrhwfrt6k%2BGDvfDRkg%2FSY%2B4eGa2pVg99OaYGkeHbM76NY1YeaXhJ9Cgu2nEtErBzqsfU3B6bSF8c%2FTB36aY4Blp1tfzQmxu4pX56VcTRA5%2BucRuZC%2B8QCZooN8z992DfnJpeIpEF2alRpXebpvd9bz5Rcy5bSkahuK0%2BwNBjjWnq8ypZ8NhUygWTbIxLcjIM6f6bE2jJgE0S0LVjmeBuyUKwk2Ewj4J2Xqf8wC02jVq9KbxhRXjP33bWe3IavW6%2B7NBcU8hwdA0YObrpWpHBCo59Rp7p%2F6e2PJ%2FDoTFTRfU9rbEfaLeNE%3D",
     "clusterMedian": 342.5,
     "spreadPct": 0.022,
     "marginPct": -0.223,
@@ -802,13 +755,57 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 100.0,
-      "feedbackCount": 109830
+      "feedbackCount": 109835
     },
     "itemWebUrl": "https://www.ebay.com/itm/237193388967?_skw=sealed+new+xbox+series+x+console&hash=item3739d3e3a7:g:44IAAeSwUqNq~4uT",
     "clusterMedian": 1649.99,
     "spreadPct": -0.03,
     "marginPct": -0.224,
     "margin": -411.95,
+    "signals": [],
+    "sellerOk": true
+  },
+  {
+    "id": "v1|206725031328|0",
+    "title": "MICROSOFT XBOX SERIES X 1TB VIDEO GAME CONSOLE - BLACK *IN SEALED*",
+    "category": "Consoles",
+    "price": 1250.0,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": true,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 100.0,
+      "feedbackCount": 137
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/206725031328?_skw=sealed+new+xbox+series+x+console&hash=item3021c5a5a0:g:jm8AAeSwjwxrBccJ",
+    "clusterMedian": 1220.0,
+    "spreadPct": -0.025,
+    "marginPct": -0.224,
+    "margin": -302.35,
+    "signals": [
+      "best_offer"
+    ],
+    "sellerOk": true
+  },
+  {
+    "id": "v1|206723212490|0",
+    "title": "KitchenAid Deluxe 4.5qt Mixer Tilt Head (Contour Silver) NEW FACTORY SEALED!",
+    "category": "Kitchen Appliances",
+    "price": 225.99,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": false,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 100.0,
+      "feedbackCount": 362
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/206723212490?_skw=sealed+new+kitchenaid+stand+mixer&hash=item3021a9e4ca:g:N0QAAeSw3etpj2mJ",
+    "clusterMedian": 237.5,
+    "spreadPct": 0.048,
+    "marginPct": -0.224,
+    "margin": -56.32,
     "signals": [],
     "sellerOk": true
   },
@@ -823,34 +820,13 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 99.9,
-      "feedbackCount": 35360
+      "feedbackCount": 35365
     },
     "itemWebUrl": "https://www.ebay.com/itm/137828946726?_skw=sealed+new+nintendo+switch+oled+console&hash=item20173ed326:g:mjEAAeSw0MdqyUp-",
     "clusterMedian": 449.5,
     "spreadPct": 0.001,
     "marginPct": -0.227,
     "margin": -111.61,
-    "signals": [],
-    "sellerOk": true
-  },
-  {
-    "id": "v1|920169374018|0",
-    "title": "PS5 SLIM Digital Edition 825GB Console (BRAND NEW) Sealed - SHIPS FAST \u2708\ufe0f\ud83d\udfe9",
-    "category": "Consoles",
-    "price": 785.43,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": false,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 100.0,
-      "feedbackCount": 156
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/920169374018?_skw=sealed+new+sony+playstation+5+slim+console&hash=itemd63e5e6142:g:n2AAAeSw5~9rAg4I",
-    "clusterMedian": 769.98,
-    "spreadPct": -0.02,
-    "marginPct": -0.228,
-    "margin": -194.45,
     "signals": [],
     "sellerOk": true
   },
@@ -878,27 +854,6 @@
     "sellerOk": true
   },
   {
-    "id": "v1|820379515065|0",
-    "title": "Milwaukee M18 18V Cordless Combo Kit 8-Tool with 3 Batteries, Charger, Bag",
-    "category": "Power Tools",
-    "price": 829.0,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": false,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 100.0,
-      "feedbackCount": 417
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/820379515065?_skw=sealed+new+milwaukee+tool+combo&hash=itembf026df8b9:g:aWEAAeSwsJVqf57p",
-    "clusterMedian": 807.0,
-    "spreadPct": -0.027,
-    "marginPct": -0.233,
-    "margin": -209.08,
-    "signals": [],
-    "sellerOk": true
-  },
-  {
     "id": "v1|198653394516|0",
     "title": "DEWALT 20V XR 3-Speed Hammer Drill & Impact Combo Kit + 2 Batteries DCK2101QQ2",
     "category": "Power Tools",
@@ -909,7 +864,7 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 99.9,
-      "feedbackCount": 23055
+      "feedbackCount": 23067
     },
     "itemWebUrl": "https://www.ebay.com/itm/198653394516?_skw=sealed+new+dewalt+drill+kit&hash=item2e40aa3e54:g:qOIAAeSwpEprAELO",
     "clusterMedian": 294.97,
@@ -920,6 +875,27 @@
       "best_offer"
     ],
     "sellerOk": true
+  },
+  {
+    "id": "v1|165384653323|0",
+    "title": "Apple AirPods Pro NEW IN BOX SEALED",
+    "category": "Apple Accessories",
+    "price": 179.0,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": false,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 0.0,
+      "feedbackCount": 10
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/165384653323?_skw=sealed+new+airpods+pro&hash=item2681b18a0b:g:hdoAAOSwg0hiL9r~",
+    "clusterMedian": 189.5,
+    "spreadPct": 0.055,
+    "marginPct": -0.237,
+    "margin": -47.56,
+    "signals": [],
+    "sellerOk": false
   },
   {
     "id": "v1|860156057889|0",
@@ -934,11 +910,34 @@
       "feedbackPct": 100.0,
       "feedbackCount": 6
     },
-    "itemWebUrl": "https://www.ebay.com/itm/860156057889?_skw=sealed+new+xbox+series+x+console&hash=itemc8454bd921:g:ulgAAeSwTKdq~fYw&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mlE7DhBN1HkpN2MRz6eG8%2BKK03yssQuhL35IpI5lKlrG7u%2BSdUum414W4vAf3aUgLlwyfoUzV%2FkVWFFw15Y167IGU5UIxMrRQEtJj3wviZKa%2BXP7nEcggv3mif5l4QMXR1FGCiY0shhhtGXZx6ThtW1Edqx%2B69MCXvqw4uUAemtBP6%2FK%2FZr8cJ8ErP43m0r5u1xS4eiqzzb6B1NB6kVa7QSaZJRnnNegYc%2BHWgv5PHXDBV81obcgw3ERfEo1kbaZJ2vsD6Njz7fR8ViK2WCAVzLnm%2BguCmeZPgAOeMYmMwzB1RmKRx7jWgJWltQJyGZzo%3D",
+    "itemWebUrl": "https://www.ebay.com/itm/860156057889?_skw=sealed+new+xbox+series+x+console&hash=itemc8454bd921:g:ulgAAeSwTKdq~fYw",
     "clusterMedian": 1899.99,
     "spreadPct": -0.053,
     "marginPct": -0.24,
     "margin": -517.0,
+    "signals": [
+      "best_offer"
+    ],
+    "sellerOk": false
+  },
+  {
+    "id": "v1|306976873724|0",
+    "title": "Apple AirPods Pro 3/New sealed box",
+    "category": "Apple Accessories",
+    "price": 190.0,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": true,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 0.0,
+      "feedbackCount": 0
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/306976873724?_skw=sealed+new+airpods+pro&hash=item47793f5cfc:g:MF8AAeSwZYRqHeNW",
+    "clusterMedian": 199.0,
+    "spreadPct": 0.045,
+    "marginPct": -0.241,
+    "margin": -51.12,
     "signals": [
       "best_offer"
     ],
@@ -955,7 +954,7 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 99.8,
-      "feedbackCount": 20112
+      "feedbackCount": 20115
     },
     "itemWebUrl": "https://www.ebay.com/itm/860185558445?_skw=sealed+new+dewalt+drill+kit&hash=itemc8470dfdad:g:mrUAAeSwpH5rCzqB",
     "clusterMedian": 179.47,
@@ -978,7 +977,7 @@
       "feedbackPct": 0.0,
       "feedbackCount": 0
     },
-    "itemWebUrl": "https://www.ebay.com/itm/366843823255?_skw=sealed+new+xbox+series+x+console&hash=item5569988497:g:RD0AAeSw995rCjMS&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7myguXikBpZ55usmJ%2Fe3a9ZkhPixegatnNkWxjQEAXbISjHDXGOJawy9IlYzOsndR%2FpQ9eLsI9K0u0VXVZM7FpEVf3Hs%2FApdDg2GCgnmbBMpcEWCIRUWa4Pf34%2FlOM%2BMwUrLlwC2VdiNopMyepTcHT5in6t2rOwINsGBLSzRsYR0wq0nupzvtbRRnmOQ6TYTqnOCIhawLNHNK6hZHkiUlb0MEr6uH1hg7TkHZZ1838soy%2FYJDBDmcyfU0QAL%2FcH%2Bam1gfKUmgcRlDaMiBXTUv%2FdusEpAk052tIKAmRvIUTpN2x41oOAcFFJ1RFDE0wnL%2F8%3D",
+    "itemWebUrl": "https://www.ebay.com/itm/366843823255?_skw=sealed+new+xbox+series+x+console&hash=item5569988497:g:RD0AAeSw995rCjMS&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7myguXikBpZ55usmJ%2Fe3a9ZkhPixegatnNkWxjQEAXbISjHDXGOJawy9IlYzOsndR%2FpQ9eLsI9K0u0VXVZM7FpEVf3Hs%2FApdDg2GCgnmbBMpcEWCIRUWa4Pf34%2FlOM%2BMwUn5wRC9rpKqUbvbgGUIED4npouyEKxJ6aRADQZYHm1R542HbY8UCl8vv6jPpzWukyVvpNlEy5zqmDNHvs1dyMbePk7kmcokuW3nEPWv2PHJhoAnH0ph9gUwb2DTPleAHkaN609AZcDqHa8SKD0lWKonBflJYbw2bfLOlDljw7Da1hMxOO1Kxq5gv4AhkD72E4%3D",
     "clusterMedian": 1700.0,
     "spreadPct": -0.059,
     "marginPct": -0.245,
@@ -999,7 +998,7 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 99.8,
-      "feedbackCount": 8541
+      "feedbackCount": 8545
     },
     "itemWebUrl": "https://www.ebay.com/itm/358730146132?_skw=sealed+new+dewalt+drill+kit&hash=item5385fba154:g:Gw8AAeSwgQJrAw5V",
     "clusterMedian": 267.36,
@@ -1056,6 +1055,71 @@
     "sellerOk": true
   },
   {
+    "id": "v1|287765844559|0",
+    "title": "DEWALT DCD803B ATOMIC 20V MAX 5-in-1 Brushless Drill Multi-Head Tool Only",
+    "category": "Power Tools",
+    "price": 185.0,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": true,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 99.6,
+      "feedbackCount": 253
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/287765844559?_skw=sealed+new+dewalt+drill+kit&hash=item43002e524f:g:~nsAAeSwYAdrCzGK",
+    "clusterMedian": 192.0,
+    "spreadPct": 0.036,
+    "marginPct": -0.251,
+    "margin": -51.84,
+    "signals": [
+      "best_offer"
+    ],
+    "sellerOk": true
+  },
+  {
+    "id": "v1|287604318634|589499306591",
+    "title": "KitchenAid Artisan Series 5-Qt Tilt-Head Stand Mixer 10-Speed KSM150PS",
+    "category": "Kitchen Appliances",
+    "price": 276.0,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": false,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 97.0,
+      "feedbackCount": 306
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/287604318634?_skw=sealed+new+kitchenaid+stand+mixer&hash=item42f68da1aa:g:7-8AAeSwh-dqtD9s&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lKv%2BnILTwEqppvU%2FfOoHBh9Ay952aC%2Bgb2SFik4gDTslVPQL9ALkqj2pktFxqOIdDkiYlZtT1%2BFEWpB8YkZWZX6gapPPDpsQ8nCe4d%2BMgRguqEWNnfGkJ4%2BMPwv30ow5lIQHUplcVIJtIQf7Nqext6eKLbFRuQ9pumSdgfHKJVq3rPmZholr40bxBl35XyRiuT11KfUff46f%2BzQo4fJhBGCe%2F7tkHp8WTF0w0z3f6NhtMCBi8YR5g%2FDNfAliKG4Jgxu87hHrSt%2F%2BaIprcncH3N%2F8nbuHXOYh1aNY5ScgQQSDW8fM1IPwnkE%2Fea9nnu1%2FI%3D",
+    "clusterMedian": 276.0,
+    "spreadPct": 0.0,
+    "marginPct": -0.251,
+    "margin": -76.58,
+    "signals": [],
+    "sellerOk": true
+  },
+  {
+    "id": "v1|287596247192|589492545624",
+    "title": "KitchenAid Artisan Series 5-Qt Tilt-Head Stand Mixer 10-Speed KSM150PS",
+    "category": "Kitchen Appliances",
+    "price": 276.0,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": false,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 97.0,
+      "feedbackCount": 306
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/287596247192?_skw=sealed+new+kitchenaid+stand+mixer&hash=item42f6127898:g:eiYAAeSw-1xqrqBP&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7njZ3DBv%2BzXCxN2L9b9TRxBdAbelhLltLl3Lod27QADKEJsrQa5ina1YtefCUMbiO9JL9YT%2F1upoL%2FxflaZZ63ZrTvP2ppPcwTSrEA3C0gQR95vqr8%2BYtH4%2F3L74yeCJRNIp4RRC7N95oamVOMgPsAKS%2Bm6tHpoj1FD%2BefnMPGj1w2rOC7lQGmcG%2BJGJ8Pd4NAgpubrdiajhnwcyG0efTc0aE2PrGabWaZ2bUSMSty2tvzGpejPPoXeMYcmOi%2Bj%2F24WIIRQSm7YDea%2Fw%2FoQA60NZb0XgVEh0JvgWIzsGuOtN9BsGmybX%2FbiW%2FCUj3HBqlY%3D",
+    "clusterMedian": 276.0,
+    "spreadPct": 0.0,
+    "marginPct": -0.251,
+    "margin": -76.58,
+    "signals": [],
+    "sellerOk": true
+  },
+  {
     "id": "v1|227614840193|0",
     "title": "NEW IN HAND XBOX Series X25 Limited Edition Console 25th anniversary SEALED",
     "category": "Consoles",
@@ -1089,7 +1153,7 @@
       "feedbackPct": 100.0,
       "feedbackCount": 23
     },
-    "itemWebUrl": "https://www.ebay.com/itm/860127047292?_skw=sealed+new+dewalt+drill+kit&hash=itemc843912e7c:g:gtIAAeSwNm9q8W8X&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kjZNs7mWdKzRHuGN9Itp9Q1IOzYbOAxzO84Jmk1mC31BrNi%2BUWgg535GP6AbNWyqdilQDDrrSBGFvOU5pM5KCAKenX69LhT7CZJSyuEo%2FMCXRxfHP4G6Pf5dS8wvhfO5A06%2FA3Uh9I%2FCOsankFevJu4PjtXHGMDHbX52uW17VNG0WtVxHGhS7W7sS8GgRlfcQetz7JKQ6c96eAO9v6fvRdEV7dgGhBmZ06fSR41f6wBMVanAg2hWHsmjRa9aq%2BDW41zcJqb49HeK2ImctyePS%2Fo1dww2Nc316P13KpIJ7BpvReWoclsYPMxy4ZEmtq6no%3D",
+    "itemWebUrl": "https://www.ebay.com/itm/860127047292?_skw=sealed+new+dewalt+drill+kit&hash=itemc843912e7c:g:gtIAAeSwNm9q8W8X&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kjZNs7mWdKzRHuGN9Itp9Q1IOzYbOAxzO84Jmk1mC31BrNi%2BUWgg535GP6AbNWyqdilQDDrrSBGFvOU5pM5KCAKenX69LhT7CZJSyuEo%2FMCXRxfHP4G6Pf5dS8wvhfO5A89yXNtTIj%2F5hZVmJty3nRyZHYKUuJy6frRVBSsNqDnS%2B%2FTrbmMJgQjTYRKVq6GZIAHnuYHGD6tTET7a3gcNpS6K5b1dN2h27LXMusZh2XGj9gmaKPtBPp0JOaT9gEvt6A4399LnrqtMeCEHKMCX%2F%2B3Tpb%2FeJzSVCeIM%2BZT8teAhJqPt4%2BYLptf760qj1BUAM%3D",
     "clusterMedian": 342.5,
     "spreadPct": -0.022,
     "marginPct": -0.256,
@@ -1110,9 +1174,9 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 99.8,
-      "feedbackCount": 3521
+      "feedbackCount": 3525
     },
-    "itemWebUrl": "https://www.ebay.com/itm/407388205640?_skw=sealed+new+dewalt+drill+kit&hash=item5eda3ab248:g:6-cAAeSw9LJq65yC&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7l2eO0sxWVBaV2Yez2hqFVVPaAWm14MJAiT3oiJAzSy0wT9%2B3X9if4x7ZC6Oyp6AsQY2yxBinlLSZurGUlUdnIs%2Fk7UR%2FL9zgvAQ%2F8Pn0hcqJ1n4DkpGrx7TI8dAwMCt1IvqIooAsdlt7XMHt3ifbJe219ebhjab4IDfaOcUaK6UvqS4KVItdUmkwA2KveErwzCh8kDhGQaPZ2Cunnsb5YWsybyvH%2BtEgvMubHrKJ4%2BZPArbY9b9tfGe1CYM%2B%2FiI1RjIFD2ngeR5ZMq7hqShTD4s%2F3Y4qqE%2BwF%2B07S907k6uZ5zxEijRJ1PnAOWX34ig%2FI%3D",
+    "itemWebUrl": "https://www.ebay.com/itm/407388205640?_skw=sealed+new+dewalt+drill+kit&hash=item5eda3ab248:g:6-cAAeSw9LJq65yC&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7l2eO0sxWVBaV2Yez2hqFVVPaAWm14MJAiT3oiJAzSy0wT9%2B3X9if4x7ZC6Oyp6AsQY2yxBinlLSZurGUlUdnIs%2Fk7UR%2FL9zgvAQ%2F8Pn0hcqJ1n4DkpGrx7TI8dAwMCt1L5mj0UOpuHiSsTTNB99R1KdJoETTdc38DNzzlc8bAVnKTV8cT3aXXGZRNuAEpfYMqKRqU91GtcN5X4I%2FoYO8GEiq2oBP%2FmRKNUcFeYsb6MD3cC696sMygCLDpbjj9saJrBIQwfnxbIUUnDbarRVfkt%2FZguLUV%2FSwB6xmx1tNBCFZ9oquPLrJK9r3WbzRjFD0Y%3D",
     "clusterMedian": 267.36,
     "spreadPct": -0.01,
     "marginPct": -0.26,
@@ -1131,9 +1195,9 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 99.8,
-      "feedbackCount": 8541
+      "feedbackCount": 8545
     },
-    "itemWebUrl": "https://www.ebay.com/itm/820384483795?_skw=sealed+new+dewalt+drill+kit&hash=itembf02b9c9d3:g:GEUAAeSwNqlrAw5v&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mUhBxlcc3cYas%2FPEhsvuSrsgwIxsNCVn5yTsUYy%2BqyZZaEc99C8HkzGHobo5qpDdF%2F88VQ2gS0e12%2Bbo7haxvGlKUBsFBcQRhp5Cqc9njM%2FIe9OVjiIYBGKb2%2FYwlVeWQLQAoe2kEU6cepcudmhJIw%2BXVBORopHfMJsqBg7xc57FoqtcduWIrD55KMr0pwfqXEt8Y0cA37oIWLC8hGar35a9EfKCgMGy6dzKP9CSIyfNyxzaG0211VVfonqYLhOGdIh5lbZVseP%2FxouuXJwGInxWhijPkiMVPNWhcC4pzGIdgM6v1ZAHb%2B9CeO%2BqozXFs%3D",
+    "itemWebUrl": "https://www.ebay.com/itm/820384483795?_skw=sealed+new+dewalt+drill+kit&hash=itembf02b9c9d3:g:GEUAAeSwNqlrAw5v&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mUhBxlcc3cYas%2FPEhsvuSrsgwIxsNCVn5yTsUYy%2BqyZZaEc99C8HkzGHobo5qpDdF%2F88VQ2gS0e12%2Bbo7haxvGlKUBsFBcQRhp5Cqc9njM%2FIe9OVjiIYBGKb2%2FYwlVeWQm1UnOpQiirDasi%2FtyisWafe%2FyRm4rw%2FY49e%2F96x7%2BqQomwG2uYenrQD0lV7N8C2twgA8xt%2Fo4A3lguyTiPl%2FQ8d876C%2FsFb4S0CPwgZbBNgIgXhU%2BMy2lbWpHC0%2FH3rrT1swOChISMsuO7JwUo99m3VeMHljHpvxlDazeBibZwgsJQoxidoLjlQAkm46tK5o%3D",
     "clusterMedian": 294.97,
     "spreadPct": -0.017,
     "marginPct": -0.26,
@@ -1154,7 +1218,7 @@
       "feedbackPct": 100.0,
       "feedbackCount": 71
     },
-    "itemWebUrl": "https://www.ebay.com/itm/960246639858?_skw=sealed+new+sony+playstation+5+slim+console&hash=itemdf9328ecf2:g:4QYAAeSwSL5rCbdt&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7lT8eSlwP3PuetqAX%2BJEsqeMoL8rg%2B5Ysmfg6M637OOq0%2BpqvwGRfR6%2FDfE9NxfupitUem0HfhT3n8ZD2IU8licE0611r1VlyHYIXebD7JPTmItOmIl9MCOyvH%2BLj5EDzSokIxVXHLUEWkOrAzE0%2FE2UYQmJGH%2B3chviAMN8EfjBq99728%2FWb67TYYTlKExV65VkYkL%2BsbsAJNNsUhprAyeoPfUt%2FnRf6MsMWrU12uJ%2B%2BvB72kkaJgErE4WYR0Ke4woabOjGBiW1Ofl02RlT6iLuyw5B22d5ElXV4Ivm%2B1YsotqzzmZeMXznxvua5A3GPhIf4RnrlTozKLIVlb7BDkt",
+    "itemWebUrl": "https://www.ebay.com/itm/960246639858?_skw=sealed+new+sony+playstation+5+slim+console&hash=itemdf9328ecf2:g:4QYAAeSwSL5rCbdt&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7lT8eSlwP3PuetqAX%2BJEsqeMoL8rg%2B5Ysmfg6M637OOq0%2BpqvwGRfR6%2FDfE9NxfupitUem0HfhT3n8ZD2IU8licE0611r1VlyHYIXebD7JPTmItOmIl9MCOyvH%2BLj5EDzQyeMDMaqxwRoITx2dfGUIGiLyv3eoZLtC%2F6L3hd4cuLlcMK%2FYRlRU2Qgmxugn8I2ireMcl2B4Q7toYywKLtbKt86aMzvA7%2FLR4b5dQnxZw84oN1QMQHwprKfMD0F5dRbvikGxuzgg%2Fw2G7D6QoWdUYPlRP9otqU7RNDM77DrazobfP1pvqTDNrCpRyeqADBBosQ%2B%2FFN87bQ7c9VoGW6XW%2B",
     "clusterMedian": 1099.55,
     "spreadPct": -0.091,
     "marginPct": -0.272,
@@ -1177,7 +1241,7 @@
       "feedbackPct": 100.0,
       "feedbackCount": 159
     },
-    "itemWebUrl": "https://www.ebay.com/itm/227629347943?_skw=sealed+new+airpods+pro&hash=item34ffc43467:g:HrsAAeSw0xRq2WSu&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nHoGfRK9P9COCUBQ9PoqHuZ1IX7QBwGm5BvojgK9N7hWxB%2BOK7Cmjm60bUIpcMczO635NYQtPJ9jtkI0eQkS7pdS0Uio7sy31Ncm8WUzG57%2Fyuz5DOowDDBNIV7kIHGSrNDwDW9H2Hy6zuSB%2BZ3uScJVjRqVbwUBov9KGhIVZfaoLxDupMZGRx7OqR%2FXPHHrYl0fC40vsr%2Bcv8k1vmWXgPQkqF3VvcVKDJ%2BuV%2Bud%2FqFz3m0%2BrnoW1xgmghW6ztM2OIFTw0LeFNHLYyNjjN6i8k%2B17n04MDeyWMUjzqvyutPg%3D%3D",
+    "itemWebUrl": "https://www.ebay.com/itm/227629347943?_skw=sealed+new+airpods+pro&hash=item34ffc43467:g:HrsAAeSw0xRq2WSu&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nHoGfRK9P9COCUBQ9PoqHuZ1IX7QBwGm5BvojgK9N7hWxB%2BOK7Cmjm60bUIpcMczO635NYQtPJ9jtkI0eQkS7pdS0Uio7sy31Ncm8WUzG57%2Fyuz5DOowDDBNIV7kIHGSpBzlWHLZOLgT8fYTa4MnBO9x%2BpAVXulxwiqQuwjmMuxMn%2F3m4t1RsJyIHqEFUXWq3LKHbOW3rElXc%2BhDSjwgMZVETeQMPKtT8drje%2FDYm8cGz29FgbuCQ2Q%2FMQyPf5EyFRq3AvHxPT6MouQZY1Yf5PTzshgINB3LygCAo4fWnjcw%3D%3D",
     "clusterMedian": 178.0,
     "spreadPct": 0.017,
     "marginPct": -0.272,
@@ -1209,27 +1273,6 @@
     "sellerOk": true
   },
   {
-    "id": "v1|128072092954|0",
-    "title": "Apple AirPods Pro 3 \u2013 Brand New Sealed",
-    "category": "Apple Accessories",
-    "price": 199.0,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": false,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 100.0,
-      "feedbackCount": 10
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/128072092954?_skw=sealed+new+airpods+pro&hash=item1dd1b10d1a:g:gSQAAeSwP-RqoXo2",
-    "clusterMedian": 199.5,
-    "spreadPct": 0.002,
-    "marginPct": -0.272,
-    "margin": -60.36,
-    "signals": [],
-    "sellerOk": false
-  },
-  {
     "id": "v1|363933777757|0",
     "title": "Apple Airpods Pro New Sealed In Original Packaging",
     "category": "Apple Accessories",
@@ -1251,47 +1294,24 @@
     "sellerOk": false
   },
   {
-    "id": "v1|800979182290|0",
-    "title": "PSA10 Pikachu AR 173/165 Pokemon Card 151 GEM MT",
-    "category": "Trading Cards",
-    "price": 196.36,
-    "condition": "Graded",
+    "id": "v1|128072092954|0",
+    "title": "Apple AirPods Pro 3 \u2013 Brand New Sealed",
+    "category": "Apple Accessories",
+    "price": 199.0,
+    "condition": "New",
     "listingType": "Buy It Now",
     "bestOffer": false,
     "watchers": 0,
     "seller": {
       "feedbackPct": 100.0,
-      "feedbackCount": 12
+      "feedbackCount": 10
     },
-    "itemWebUrl": "https://www.ebay.com/itm/800979182290?_skw=PSA+10+graded+pokemon+card&hash=itemba7e1462d2:g:FckAAeSwQ4VrC4pf",
-    "clusterMedian": 196.9,
-    "spreadPct": 0.003,
-    "marginPct": -0.273,
-    "margin": -59.79,
-    "signals": [],
-    "sellerOk": false
-  },
-  {
-    "id": "v1|373904364881|0",
-    "title": "Apple Airpods Pro New in Box (Sealed)",
-    "category": "Apple Accessories",
-    "price": 200.0,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": true,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 0.0,
-      "feedbackCount": 1
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/373904364881?_skw=sealed+new+airpods+pro&hash=item570e6fd551:g:v60AAOSwl6dh6Ow1",
-    "clusterMedian": 200.0,
+    "itemWebUrl": "https://www.ebay.com/itm/128072092954?_skw=sealed+new+airpods+pro&hash=item1dd1b10d1a:g:gSQAAeSwP-RqoXo2",
+    "clusterMedian": 199.0,
     "spreadPct": 0.0,
     "marginPct": -0.274,
-    "margin": -61.0,
-    "signals": [
-      "best_offer"
-    ],
+    "margin": -60.79,
+    "signals": [],
     "sellerOk": false
   },
   {
@@ -1305,13 +1325,13 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 99.5,
-      "feedbackCount": 1348
+      "feedbackCount": 1349
     },
     "itemWebUrl": "https://www.ebay.com/itm/960239479853?_skw=sealed+new+airpods+pro&hash=itemdf92bbac2d:g:Dg0AAeSw9mZrBgX-",
-    "clusterMedian": 199.5,
-    "spreadPct": -0.002,
-    "marginPct": -0.275,
-    "margin": -61.43,
+    "clusterMedian": 199.0,
+    "spreadPct": -0.005,
+    "marginPct": -0.277,
+    "margin": -61.86,
     "signals": [],
     "sellerOk": true
   },
@@ -1329,35 +1349,58 @@
       "feedbackCount": 0
     },
     "itemWebUrl": "https://www.ebay.com/itm/366586690478?_skw=sealed+new+airpods+pro&hash=item555a44fbae:g:Ck0AAeSweXxqcm4C",
-    "clusterMedian": 199.5,
-    "spreadPct": -0.003,
-    "marginPct": -0.276,
-    "margin": -61.44,
+    "clusterMedian": 199.0,
+    "spreadPct": -0.005,
+    "marginPct": -0.277,
+    "margin": -61.87,
     "signals": [
       "best_offer"
     ],
     "sellerOk": false
   },
   {
-    "id": "v1|800979182309|0",
-    "title": "PSA10 Pikachu AR 173/165 Pokemon Card 151 GEM MT",
-    "category": "Trading Cards",
-    "price": 197.43,
-    "condition": "Graded",
+    "id": "v1|800975849689|0",
+    "title": "Sony PlayStation 5 PS5 Slim Disc Console 1TB Brand New Sealed",
+    "category": "Consoles",
+    "price": 980.0,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": true,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 0.0,
+      "feedbackCount": 0
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/800975849689?_skw=sealed+new+sony+playstation+5+slim+console&hash=itemba7de188d9:g:wqEAAeSwC2RrC4aL",
+    "clusterMedian": 890.0,
+    "spreadPct": -0.101,
+    "marginPct": -0.282,
+    "margin": -299.2,
+    "signals": [
+      "best_offer"
+    ],
+    "sellerOk": false
+  },
+  {
+    "id": "v1|377511439297|0",
+    "title": "DeWalt Brushless 1/2\u201d Drill Drive 20V Kit Batteries Bag DCD777C2 Sealed New ",
+    "category": "Power Tools",
+    "price": 141.99,
+    "condition": "New",
     "listingType": "Buy It Now",
     "bestOffer": false,
     "watchers": 0,
     "seller": {
-      "feedbackPct": 100.0,
-      "feedbackCount": 12
+      "feedbackPct": 99.2,
+      "feedbackCount": 6646
     },
-    "itemWebUrl": "https://www.ebay.com/itm/800979182309?_skw=PSA+10+graded+pokemon+card&hash=itemba7e1462e5:g:WkMAAeSwtrJrC4pc",
-    "clusterMedian": 196.9,
-    "spreadPct": -0.003,
-    "marginPct": -0.277,
-    "margin": -60.94,
+    "itemWebUrl": "https://www.ebay.com/itm/377511439297?_skw=sealed+new+dewalt+drill+kit&hash=item57e56f6bc1:g:fnUAAeSwMXRqsHly",
+    "clusterMedian": 146.0,
+    "spreadPct": 0.027,
+    "marginPct": -0.284,
+    "margin": -45.62,
     "signals": [],
-    "sellerOk": false
+    "sellerOk": true
   },
   {
     "id": "v1|306017156888|0",
@@ -1370,7 +1413,7 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 99.7,
-      "feedbackCount": 4869
+      "feedbackCount": 4871
     },
     "itemWebUrl": "https://www.ebay.com/itm/306017156888?_skw=sealed+new+sony+playstation+5+slim+console&hash=item47400b3f18:g:PEcAAeSwT2ppTDp2",
     "clusterMedian": 1122.0,
@@ -1402,27 +1445,6 @@
     "sellerOk": true
   },
   {
-    "id": "v1|800859848079|0",
-    "title": "Milwaukee 2695-25CX M18 18V Cordless 5 Tool Combo Kit BRAND NEW",
-    "category": "Power Tools",
-    "price": 499.99,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": false,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 100.0,
-      "feedbackCount": 302
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/800859848079?_skw=sealed+new+milwaukee+tool+combo&hash=itemba76f77d8f:g:3fMAAeSwY-Fq5hhJ",
-    "clusterMedian": 459.97,
-    "spreadPct": -0.087,
-    "marginPct": -0.288,
-    "margin": -157.32,
-    "signals": [],
-    "sellerOk": true
-  },
-  {
     "id": "v1|128183742592|0",
     "title": "Milwaukee M12 Cordless Lithium-ION 5-Tool Combo Kit 2498-25",
     "category": "Power Tools",
@@ -1435,7 +1457,7 @@
       "feedbackPct": 100.0,
       "feedbackCount": 247
     },
-    "itemWebUrl": "https://www.ebay.com/itm/128183742592?_skw=sealed+new+milwaukee+tool+combo&hash=item1dd858b080:g:aWUAAeSwNLtqzDrO&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mG%2FLMJSPFLgkbCZp4zI5ZdZjXE8yMDYC2ffH2nd1iR3GXxJBCewD88FvYLbWP269I%2Bnl%2Bo4bbMMulsw%2B2UpS32gBn5CCDqeon5ya27aZMu887sWVXqZmisCNC55cDoQcwdCJHrwjQnMXw%2FaM3wnLg%2FkKujk9uqmsNfVOMP6igEtCQq9XJn0%2F2T1tQ2r1zrBnldTcaYQJKfZQKkbQQZIfSf07LAKoHEd1Jisl0izgRjas3xhAwJwOQQM5JJoPMEIsAqkweuuZJ561qL3GXBrMjQcF%2FB1Dw5uWmjnVG6pvyZlu8iFrV2QOMyssJh%2BzElVNg%3D",
+    "itemWebUrl": "https://www.ebay.com/itm/128183742592?_skw=sealed+new+milwaukee+tool+combo&hash=item1dd858b080:g:aWUAAeSwNLtqzDrO&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mG%2FLMJSPFLgkbCZp4zI5ZdZjXE8yMDYC2ffH2nd1iR3GXxJBCewD88FvYLbWP269I%2Bnl%2Bo4bbMMulsw%2B2UpS32gBn5CCDqeon5ya27aZMu887sWVXqZmisCNC55cDoQczkMtjFE82duxkzRYClgZ6MyycKlvbZUkAD3xdGifkHQQ0tjAcgQk8rj2VqR0I4lxpqQ4DIOKDKz65mlfNH2dE7kkL7Dco9KWCAxzL2FNZq5pIw32666ZAYknEX%2Fw52mrUVhLAga8JXeKpw3SrqsrPbwBHjz%2F9EpPKtmTv2zQ7C1CWAhZWGaezMR5XgkrmbXOM%3D",
     "clusterMedian": 437.5,
     "spreadPct": -0.086,
     "marginPct": -0.289,
@@ -1443,6 +1465,73 @@
     "signals": [
       "best_offer"
     ],
+    "sellerOk": true
+  },
+  {
+    "id": "v1|267853643080|0",
+    "title": "PSA 10 Seismitoad EX 010/049 Build Speed Style Deck Japanese Graded Pokemon Card",
+    "category": "Trading Cards",
+    "price": 159.99,
+    "condition": "Graded",
+    "listingType": "Buy It Now",
+    "bestOffer": true,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 100.0,
+      "feedbackCount": 1908
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/267853643080?_skw=PSA+10+graded+pokemon+card&hash=item3e5d523d48:g:afQAAeSwiWRrBduW",
+    "clusterMedian": 159.99,
+    "spreadPct": 0.0,
+    "marginPct": -0.293,
+    "margin": -52.8,
+    "signals": [
+      "best_offer"
+    ],
+    "sellerOk": true
+  },
+  {
+    "id": "v1|267853643110|0",
+    "title": "PSA 10 Seismitoad EX 010/049 Build Speed Style Deck Japanese Graded Pokemon Card",
+    "category": "Trading Cards",
+    "price": 159.99,
+    "condition": "Graded",
+    "listingType": "Buy It Now",
+    "bestOffer": true,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 100.0,
+      "feedbackCount": 1908
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/267853643110?_skw=PSA+10+graded+pokemon+card&hash=item3e5d523d66:g:UbkAAeSwOPZrBduU",
+    "clusterMedian": 159.99,
+    "spreadPct": 0.0,
+    "marginPct": -0.293,
+    "margin": -52.8,
+    "signals": [
+      "best_offer"
+    ],
+    "sellerOk": true
+  },
+  {
+    "id": "v1|147703236199|0",
+    "title": "KitchenAid Deluxe 4.5qt Mixer Tilt Head (Contour Silver) NEW  SEALED",
+    "category": "Kitchen Appliances",
+    "price": 249.0,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": false,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 100.0,
+      "feedbackCount": 2889
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/147703236199?_skw=sealed+new+kitchenaid+stand+mixer&hash=item2263cc8667:g:BC8AAeSwSCFrC5yq&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mE1W1aFWqrdjm8Fr8p9%2Bhj%2B0x4Z7IoNazoV9Lra6NEu6VMyx%2B58r0a%2FvGgauaoYBpVzwF%2BBtlFTJVn%2Fj09U6kpXjAF2NWD%2Fmp6VDQN0UrIDes8aJgKOf%2FefRWivVlZ9UxZx3TrlsUk2qi08jxWViHgNupAEms8qztiB4gsw%2F58Ko0JUBgVXXYu4j9Vy8SSfua0iFdRFTsxlEAEtm3fClR69x%2FUKind1ow12VYYNniDQjZMNf4G9hYJBtNv5SRn9ZVHjXWlG%2F5GJ4N7YsD7Rhic3Q%2FWl41qSzpHhhbn7TvWmui1DXUAfkGofQjfU1LcSoY%3D",
+    "clusterMedian": 237.5,
+    "spreadPct": -0.048,
+    "marginPct": -0.294,
+    "margin": -81.05,
+    "signals": [],
     "sellerOk": true
   },
   {
@@ -1469,6 +1558,27 @@
     "sellerOk": true
   },
   {
+    "id": "v1|336884579059|0",
+    "title": "DEWALT DCD803B ATOMIC 20V MAX 5-in-1 Brushless Drill Multi-Head Tool Only",
+    "category": "Power Tools",
+    "price": 199.0,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": false,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 99.7,
+      "feedbackCount": 6092
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/336884579059?_skw=sealed+new+dewalt+drill+kit&hash=item4e6fe2baf3:g:slsAAeSw5BRq7pr8",
+    "clusterMedian": 192.0,
+    "spreadPct": -0.036,
+    "marginPct": -0.301,
+    "margin": -66.88,
+    "signals": [],
+    "sellerOk": true
+  },
+  {
     "id": "v1|880126846064|0",
     "title": "Milwaukee 3692-22CT M18 Compact Brushless 2-Tool Combo Kit - New! Sealed!",
     "category": "Power Tools",
@@ -1479,7 +1589,7 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 99.9,
-      "feedbackCount": 2397
+      "feedbackCount": 2399
     },
     "itemWebUrl": "https://www.ebay.com/itm/880126846064?_skw=sealed+new+milwaukee+tool+combo&hash=itemcceba5e470:g:g3IAAeSw0gBq26we",
     "clusterMedian": 235.0,
@@ -1504,7 +1614,7 @@
       "feedbackPct": 100.0,
       "feedbackCount": 4
     },
-    "itemWebUrl": "https://www.ebay.com/itm/960224075436?_skw=sealed+new+milwaukee+tool+combo&hash=itemdf91d09eac:g:vC4AAeSw0w9rASID&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7n4WgmR%2FcTFqhnv%2F%2BbVc%2FDS09iltakom3W0qlT5muvN%2Fq6OEm%2BOLvpeW4Z%2BDUdpjbwNeOMtB%2BJsgS7JwqnVqb4mbVNW%2FD7ENpcLTGLXzaPlZvKS8YQtJ4D9rTS9rBM%2B2j7j6I9BjYPEKQAMn%2Fa4frR123iXfyow0m3liI%2F5W%2BJIwsnpRBhMb7hdRNaGiExjl78N3CW%2Bpyf5GcfZYlplQYQH8hDX17JSMIUTciK5gwVHfuEZpo9VKMXutu70b8iiDIkmHk47x8K9ldynMIRLY6kliNTWeWGMc3d0e%2BXF0YSq6On5MHP%2BOj8CRg7F7RBl6dM%3D",
+    "itemWebUrl": "https://www.ebay.com/itm/960224075436?_skw=sealed+new+milwaukee+tool+combo&hash=itemdf91d09eac:g:vC4AAeSw0w9rASID&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7n4WgmR%2FcTFqhnv%2F%2BbVc%2FDS09iltakom3W0qlT5muvN%2Fq6OEm%2BOLvpeW4Z%2BDUdpjbwNeOMtB%2BJsgS7JwqnVqb4mbVNW%2FD7ENpcLTGLXzaPlZvKS8YQtJ4D9rTS9rBM%2B2j4OiZWnBsGKxDFf9vN8mig4dGFsjbm0U3Q1OZgR8EmuWOvTdCuGuU%2BzVTIVzGu%2Bq9K7nOeJdurxAXiwqqDrbkN7mvYsysgUll8HNQjkCXG3WZX45NPHUT4xRv8GUNTJCF6AEazpzbg%2Fxzi0a8PX4GOCe7CBFNmspJlQfLoSWxw4G82keXVg6Dw2GJkhjijC71g%3D",
     "clusterMedian": 1049.99,
     "spreadPct": -0.143,
     "marginPct": -0.305,
@@ -1525,7 +1635,7 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 99.6,
-      "feedbackCount": 1300
+      "feedbackCount": 1301
     },
     "itemWebUrl": "https://www.ebay.com/itm/820276848612?_skw=sealed+new+dewalt+drill+kit&hash=itembefc4f67e4:g:YDUAAeSwwvJq3kWU",
     "clusterMedian": 152.5,
@@ -1536,25 +1646,27 @@
     "sellerOk": true
   },
   {
-    "id": "v1|880157868288|0",
-    "title": "New DeWalt DCD794D1 20V MAX Atomic Compact Series 1/2\" Drill Driver Kit",
-    "category": "Power Tools",
-    "price": 99.99,
+    "id": "v1|373904364881|0",
+    "title": "Apple Airpods Pro New in Box (Sealed)",
+    "category": "Apple Accessories",
+    "price": 200.0,
     "condition": "New",
     "listingType": "Buy It Now",
-    "bestOffer": false,
+    "bestOffer": true,
     "watchers": 0,
     "seller": {
-      "feedbackPct": 99.4,
-      "feedbackCount": 10902
+      "feedbackPct": 0.0,
+      "feedbackCount": 1
     },
-    "itemWebUrl": "https://www.ebay.com/itm/880157868288?_skw=sealed+new+dewalt+drill+kit&hash=itemcced7f4100:g:~CQAAeSwI2Jq-ykJ",
-    "clusterMedian": 104.99,
-    "spreadPct": 0.048,
-    "marginPct": -0.313,
-    "margin": -36.15,
-    "signals": [],
-    "sellerOk": true
+    "itemWebUrl": "https://www.ebay.com/itm/373904364881?_skw=sealed+new+airpods+pro&hash=item570e6fd551:g:v60AAOSwl6dh6Ow1",
+    "clusterMedian": 189.5,
+    "spreadPct": -0.055,
+    "marginPct": -0.315,
+    "margin": -70.13,
+    "signals": [
+      "best_offer"
+    ],
+    "sellerOk": false
   },
   {
     "id": "v1|840129925734|0",
@@ -1590,7 +1702,7 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 100.0,
-      "feedbackCount": 1266
+      "feedbackCount": 1267
     },
     "itemWebUrl": "https://www.ebay.com/itm/178525989116?_skw=sealed+new+dewalt+drill+kit&hash=item2990fa68fc:g:5YsAAeSwVgFqtamE",
     "clusterMedian": 179.47,
@@ -1611,7 +1723,7 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 100.0,
-      "feedbackCount": 2432
+      "feedbackCount": 2434
     },
     "itemWebUrl": "https://www.ebay.com/itm/960216855916?_skw=sealed+new+kitchenaid+stand+mixer&hash=itemdf9162756c:g:q0sAAeSwz6xqNexq",
     "clusterMedian": 44.58,
@@ -1620,6 +1732,29 @@
     "margin": -12.56,
     "signals": [
       "below_cluster"
+    ],
+    "sellerOk": true
+  },
+  {
+    "id": "v1|406993720428|0",
+    "title": "DeWalt Brushless 1/2\u201d Drill Drive 20V Kit Batteries Bag DCD777C2 Sealed New ",
+    "category": "Power Tools",
+    "price": 150.0,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": true,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 100.0,
+      "feedbackCount": 334
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/406993720428?_skw=sealed+new+dewalt+drill+kit&hash=item5ec2b7546c:g:UYcAAeSw5BlqKxVl",
+    "clusterMedian": 146.0,
+    "spreadPct": -0.027,
+    "marginPct": -0.32,
+    "margin": -54.23,
+    "signals": [
+      "best_offer"
     ],
     "sellerOk": true
   },
@@ -1643,29 +1778,6 @@
     "margin": -110.97,
     "signals": [],
     "sellerOk": true
-  },
-  {
-    "id": "v1|304025924461|0",
-    "title": "apple airpods pro new in box sealed",
-    "category": "Apple Accessories",
-    "price": 220.0,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": true,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 0.0,
-      "feedbackCount": 65
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/304025924461?_skw=sealed+new+airpods+pro&hash=item46c95b736d:g:BVgAAOSwJSpgv3QC",
-    "clusterMedian": 200.0,
-    "spreadPct": -0.1,
-    "marginPct": -0.337,
-    "margin": -82.5,
-    "signals": [
-      "best_offer"
-    ],
-    "sellerOk": false
   },
   {
     "id": "v1|267120381924|0",
@@ -1722,7 +1834,7 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 99.9,
-      "feedbackCount": 280444
+      "feedbackCount": 280449
     },
     "itemWebUrl": "https://www.ebay.com/itm/204282630720?_skw=sealed+new+milwaukee+tool+combo&hash=item2f90319240:g:r28AAeSw3YRrBzMs",
     "clusterMedian": 767.75,
@@ -1731,50 +1843,6 @@
     "margin": -372.23,
     "signals": [],
     "sellerOk": true
-  },
-  {
-    "id": "v1|940127499659|0",
-    "title": "New DeWalt DCD794D1 20V MAX Atomic Compact Series 1/2\" Drill Driver Kit",
-    "category": "Power Tools",
-    "price": 109.99,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": false,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 99.8,
-      "feedbackCount": 6618
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/940127499659?_skw=sealed+new+dewalt+drill+kit&hash=itemdae3f7358b:g:yCMAAeSw-3FrCcbK",
-    "clusterMedian": 104.99,
-    "spreadPct": -0.048,
-    "marginPct": -0.372,
-    "margin": -46.9,
-    "signals": [],
-    "sellerOk": true
-  },
-  {
-    "id": "v1|304182919553|0",
-    "title": "apple airpods pro new in box sealed",
-    "category": "Apple Accessories",
-    "price": 235.0,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": true,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 0.0,
-      "feedbackCount": 2
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/304182919553?_skw=sealed+new+airpods+pro&hash=item46d2b70181:g:zgUAAOSw~9phVi0x",
-    "clusterMedian": 200.0,
-    "spreadPct": -0.175,
-    "marginPct": -0.378,
-    "margin": -98.62,
-    "signals": [
-      "best_offer"
-    ],
-    "sellerOk": false
   },
   {
     "id": "v1|227632281058|0",
@@ -1787,7 +1855,7 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 100.0,
-      "feedbackCount": 320
+      "feedbackCount": 322
     },
     "itemWebUrl": "https://www.ebay.com/itm/227632281058?_skw=sealed+new+airpods+pro&hash=item34fff0f5e2:g:hIQAAeSwuvtrBzBA",
     "clusterMedian": 172.67,
@@ -1821,6 +1889,29 @@
     "sellerOk": true
   },
   {
+    "id": "v1|304182919553|0",
+    "title": "apple airpods pro new in box sealed",
+    "category": "Apple Accessories",
+    "price": 235.0,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": true,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 0.0,
+      "feedbackCount": 2
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/304182919553?_skw=sealed+new+airpods+pro&hash=item46d2b70181:g:zgUAAOSw~9phVi0x",
+    "clusterMedian": 189.5,
+    "spreadPct": -0.24,
+    "marginPct": -0.413,
+    "margin": -107.76,
+    "signals": [
+      "best_offer"
+    ],
+    "sellerOk": false
+  },
+  {
     "id": "v1|198691269202|0",
     "title": "KitchenAid KSMVSA Fresh Prep Slicer Shredder Attachment Stand Mixer - New Sealed",
     "category": "Kitchen Appliances",
@@ -1831,7 +1922,7 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 99.9,
-      "feedbackCount": 3519
+      "feedbackCount": 3521
     },
     "itemWebUrl": "https://www.ebay.com/itm/198691269202?_skw=sealed+new+kitchenaid+stand+mixer&hash=item2e42ec2a52:g:X2MAAeSwkhlqxEPK",
     "clusterMedian": 39.99,
@@ -1854,7 +1945,7 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 99.5,
-      "feedbackCount": 387
+      "feedbackCount": 388
     },
     "itemWebUrl": "https://www.ebay.com/itm/128180366982?_skw=sealed+new+kitchenaid+stand+mixer&hash=item1dd8252e86:g:4nsAAeSwMixq7qpD",
     "clusterMedian": 39.99,
@@ -1965,7 +2056,7 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 99.9,
-      "feedbackCount": 2348
+      "feedbackCount": 2352
     },
     "itemWebUrl": "https://www.ebay.com/itm/198769468211?_skw=sealed+new+instant+pot&hash=item2e47956333:g:I0gAAeSwnq1q6mAQ",
     "clusterMedian": 14.32,
@@ -1988,7 +2079,7 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 100.0,
-      "feedbackCount": 1
+      "feedbackCount": 2
     },
     "itemWebUrl": "https://www.ebay.com/itm/800978691791?_skw=sealed+new+instant+pot&hash=itemba7e0ce6cf:g:-YUAAeSwH2prC1vt",
     "clusterMedian": 14.32,
@@ -2001,44 +2092,23 @@
     "sellerOk": false
   },
   {
-    "id": "v1|820410488016|0",
-    "title": "2Pack Sealing Ring 3 Quart for Instant Pot, BPAFree Sealing Ring Replacement ...",
+    "id": "v1|206634840367|0",
+    "title": "2 Pack Sealing Ring 6QT for Instant Pot, Food-Grade Silicone Seal Rings Replacem",
     "category": "Kitchen Appliances",
-    "price": 10.6,
+    "price": 12.39,
     "condition": "New",
     "listingType": "Buy It Now",
     "bestOffer": false,
     "watchers": 0,
     "seller": {
-      "feedbackPct": 94.6,
-      "feedbackCount": 100
+      "feedbackPct": 99.8,
+      "feedbackCount": 5255
     },
-    "itemWebUrl": "https://www.ebay.com/itm/820410488016?_skw=sealed+new+instant+pot&hash=itembf044694d0:g:C7wAAeSwVZNrCzzb",
-    "clusterMedian": 10.46,
-    "spreadPct": -0.014,
-    "marginPct": -1.15,
-    "margin": -22.3,
-    "signals": [],
-    "sellerOk": false
-  },
-  {
-    "id": "v1|406965618192|0",
-    "title": "2Pack Sealing Ring 3 Quart for Instant Pot, BPAFree Sealing Ring Replacement ...",
-    "category": "Kitchen Appliances",
-    "price": 10.31,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": false,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 99.9,
-      "feedbackCount": 2107
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/406965618192?_skw=sealed+new+instant+pot&hash=item5ec10a8610:g:PDIAAeSw-BlqHUMj",
-    "clusterMedian": 10.46,
-    "spreadPct": 0.014,
-    "marginPct": -1.152,
-    "margin": -21.99,
+    "itemWebUrl": "https://www.ebay.com/itm/206634840367?_skw=sealed+new+instant+pot&hash=item301c65712f:g:OT0AAeSwv4pq1Dwk",
+    "clusterMedian": 10.97,
+    "spreadPct": -0.129,
+    "marginPct": -1.115,
+    "margin": -23.78,
     "signals": [],
     "sellerOk": true
   },
@@ -2056,33 +2126,12 @@
       "feedbackCount": 19
     },
     "itemWebUrl": "https://www.ebay.com/itm/880013129048?_skw=sealed+new+instant+pot&hash=itemcce4deb558:g:qM8AAeSwV8NqzeNo",
-    "clusterMedian": 10.33,
-    "spreadPct": -0.062,
-    "marginPct": -1.152,
-    "margin": -22.81,
+    "clusterMedian": 10.97,
+    "spreadPct": 0.0,
+    "marginPct": -1.124,
+    "margin": -22.25,
     "signals": [],
     "sellerOk": false
-  },
-  {
-    "id": "v1|920195494974|0",
-    "title": "2 Pack Sealing Ring 6QT for Instant Pot, Food-Grade Silicone Seal Rings Replacem",
-    "category": "Kitchen Appliances",
-    "price": 10.33,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": false,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 97.4,
-      "feedbackCount": 74
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/920195494974?_skw=sealed+new+instant+pot&hash=itemd63fecf43e:g:984AAeSw~5lrCyaL",
-    "clusterMedian": 10.33,
-    "spreadPct": 0.0,
-    "marginPct": -1.158,
-    "margin": -22.12,
-    "signals": [],
-    "sellerOk": true
   },
   {
     "id": "v1|336847336669|0",
@@ -2098,11 +2147,13 @@
       "feedbackCount": 62
     },
     "itemWebUrl": "https://www.ebay.com/itm/336847336669?_skw=sealed+new+instant+pot&hash=item4e6daa74dd:g:7fwAAeSwU8hq0hVj",
-    "clusterMedian": 10.33,
-    "spreadPct": 0.072,
-    "marginPct": -1.165,
-    "margin": -21.32,
-    "signals": [],
+    "clusterMedian": 10.97,
+    "spreadPct": 0.126,
+    "marginPct": -1.134,
+    "margin": -20.77,
+    "signals": [
+      "below_cluster"
+    ],
     "sellerOk": true
   }
 ]
