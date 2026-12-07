@@ -10,7 +10,7 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 99.7,
-      "feedbackCount": 127151
+      "feedbackCount": 127154
     },
     "itemWebUrl": "https://www.ebay.com/itm/276576306646?_skw=sealed+new+milwaukee+tool+combo&hash=item40653b85d6:g:oW0AAeSwx0lq-IkW",
     "clusterMedian": 780.5,
@@ -35,7 +35,7 @@
       "feedbackPct": 100.0,
       "feedbackCount": 9
     },
-    "itemWebUrl": "https://www.ebay.com/itm/800910543783?_skw=sealed+new+dewalt+drill+kit&hash=itemba79fd0ba7:g:-fQAAeSwAKxq9oG4&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mJgKMgqjA8JcsOFdWcDkhJ3x%2BNhsOVy%2BV6fgkpIor2ERpUr91p3A2bNxCSHA2D9uP46Rf6xeAIn6GEvkRBJ3sTJLNt7fjLcpGNJ9bmHOZBXU99d1aX9VjLt5iP92oZaUwrRvojJHAo74E3bqi%2FheD%2FYGzDKONXqRH2Aa%2Fa9NVqSA%2F1tYmma5t1S3zFxdrfDxeffv7BnKcxrUocsdsb5IZo%2BkN185Pw%2B1JSP2GNE9fg9c5liu39hzyo9w%2Fi%2BqT2yiQ2dIz50EMZ4rAOCzKv77at2bpkv4nFKqV%2BXm5RDfCnrafZCjhcaMR6TXANZ%2Bza0A0%3D",
+    "itemWebUrl": "https://www.ebay.com/itm/800910543783?_skw=sealed+new+dewalt+drill+kit&hash=itemba79fd0ba7:g:-fQAAeSwAKxq9oG4&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mJgKMgqjA8JcsOFdWcDkhJ3x%2BNhsOVy%2BV6fgkpIor2ERpUr91p3A2bNxCSHA2D9uP46Rf6xeAIn6GEvkRBJ3sTJLNt7fjLcpGNJ9bmHOZBXU99d1aX9VjLt5iP92oZaUy5u2fMm8vDCcioOPS9%2BobxBe0cX1CwzvmW5gedTveNnXhPEPGq84t2GXbCLa%2B731qJDo7%2Be2KlhW%2B%2B9fGPUu7Xyfan8R9pQ%2FxHII1UKGwyqr1EUnDjI1sf4XpIDx8TU8I5lSeW3XE9k%2Fa0J1Cku4GuzG8oMwTIqAxJE9d1aj3kb1SCWCnRAzZFeZQSNMA4FqI%3D",
     "clusterMedian": 270.0,
     "spreadPct": 0.359,
     "marginPct": 0.149,
@@ -44,6 +44,30 @@
       "below_cluster"
     ],
     "sellerOk": false
+  },
+  {
+    "id": "v1|257888703554|0",
+    "title": "Nintendo Switch OLED Zelda Tears of the Kingdom Factory Sealed US Release",
+    "category": "Consoles",
+    "price": 349.99,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": true,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 99.6,
+      "feedbackCount": 1673
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/257888703554?_skw=sealed+new+nintendo+switch+oled+console&hash=item3c0b5d5442:g:kc4AAeSwPXdq9mWH",
+    "clusterMedian": 449.0,
+    "spreadPct": 0.221,
+    "marginPct": -0.015,
+    "margin": -5.61,
+    "signals": [
+      "below_cluster",
+      "best_offer"
+    ],
+    "sellerOk": true
   },
   {
     "id": "v1|336785178917|0",
@@ -68,6 +92,30 @@
       "best_offer"
     ],
     "sellerOk": false
+  },
+  {
+    "id": "v1|158006093234|0",
+    "title": "Nintendo Switch OLED Pok\u00e9mon Scarlet & Violet Edition - NEW SEALED - US Edition",
+    "category": "Consoles",
+    "price": 450.0,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": true,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 100.0,
+      "feedbackCount": 319
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/158006093234?_skw=sealed+new+nintendo+switch+oled+console&hash=item24c9e5a5b2:g:wKUAAeSwGiFqMgtU",
+    "clusterMedian": 556.98,
+    "spreadPct": 0.192,
+    "marginPct": -0.039,
+    "margin": -19.18,
+    "signals": [
+      "below_cluster",
+      "best_offer"
+    ],
+    "sellerOk": true
   },
   {
     "id": "v1|407406429547|0",
@@ -117,26 +165,24 @@
     "sellerOk": true
   },
   {
-    "id": "v1|237231860106|0",
+    "id": "v1|307321983810|0",
     "title": "Xbox Series X X25 Special Edition 25th Anniversary Console NEW IN HAND SEALED",
     "category": "Consoles",
-    "price": 1699.9,
+    "price": 1600.0,
     "condition": "New",
     "listingType": "Buy It Now",
     "bestOffer": false,
     "watchers": 0,
     "seller": {
-      "feedbackPct": 100.0,
-      "feedbackCount": 719
+      "feedbackPct": 98.2,
+      "feedbackCount": 214
     },
-    "itemWebUrl": "https://www.ebay.com/itm/237231860106?_skw=sealed+new+xbox+series+x+console&hash=item373c1ee98a:g:hbkAAeSwauVrFeEk&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nyk82%2Fj4Nc2LIM8OL%2BIcz5VtUAj%2Fnapi%2BJcl%2Bd3b7hDTSNy1SVWPT330dqH2C6usEH0mn9dKvuPgTHg1%2FQedN73FtxOj%2B4%2FTLYr7i0UaO1xLupN9p7hNThRfnJ62NFVpOvhSTKO4RppizHB7iGUF5MEDFw0GRUmgLr1JmSAT22ZfT62jEo%2ByJ1EuFtPNdv%2FJaWTjHW262d2Z6lsSQnz5FUUiB2rdcUEqGEolaiRxhyXIkLJt94OFlsSZmX6x2nRLDfHRB1PhzAlbOBhwgkbl7JqzpI6ehWkgtOpDDQPLQABCzj41ujS%2FwiI48aUlIBrEI%3D",
-    "clusterMedian": 1899.99,
-    "spreadPct": 0.105,
-    "marginPct": -0.106,
-    "margin": -194.4,
-    "signals": [
-      "below_cluster"
-    ],
+    "itemWebUrl": "https://www.ebay.com/itm/307321983810?_skw=sealed+new+xbox+series+x+console&hash=item478dd15342:g:UvAAAeSw4P9rFh5u",
+    "clusterMedian": 1774.95,
+    "spreadPct": 0.099,
+    "marginPct": -0.113,
+    "margin": -195.8,
+    "signals": [],
     "sellerOk": true
   },
   {
@@ -163,65 +209,23 @@
     "sellerOk": false
   },
   {
-    "id": "v1|237226318782|0",
-    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 NEW Sealed - In Hand",
+    "id": "v1|237231860106|0",
+    "title": "Xbox Series X X25 Special Edition 25th Anniversary Console NEW IN HAND SEALED",
     "category": "Consoles",
-    "price": 799.99,
+    "price": 1649.9,
     "condition": "New",
     "listingType": "Buy It Now",
     "bestOffer": false,
     "watchers": 0,
     "seller": {
       "feedbackPct": 100.0,
-      "feedbackCount": 3919
+      "feedbackCount": 719
     },
-    "itemWebUrl": "https://www.ebay.com/itm/237226318782?_skw=sealed+new+sony+playstation+5+slim+console&hash=item373bca5bbe:g:opIAAeSwAYVrEi95",
-    "clusterMedian": 880.0,
-    "spreadPct": 0.091,
-    "marginPct": -0.132,
-    "margin": -114.39,
-    "signals": [],
-    "sellerOk": true
-  },
-  {
-    "id": "v1|377662450518|0",
-    "title": "Milwaukee 3697-24PO M18 FUEL 4-Tool Combo Kit w/ PACKOUT Rolling Box",
-    "category": "Power Tools",
-    "price": 976.67,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": false,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 99.8,
-      "feedbackCount": 198005
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/377662450518?_skw=sealed+new+milwaukee+tool+combo&hash=item57ee6fab56:g:nxUAAeSwXzNrAItf",
-    "clusterMedian": 1024.34,
-    "spreadPct": 0.047,
-    "marginPct": -0.169,
-    "margin": -178.75,
-    "signals": [],
-    "sellerOk": true
-  },
-  {
-    "id": "v1|336930877763|0",
-    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 New Sealed - SHIPS NOW",
-    "category": "Consoles",
-    "price": 789.0,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": false,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 100.0,
-      "feedbackCount": 96
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/336930877763?_skw=sealed+new+sony+playstation+5+slim+console&hash=item4e72a53143:g:6CoAAeSw841rFNsn",
-    "clusterMedian": 829.99,
-    "spreadPct": 0.049,
-    "marginPct": -0.171,
-    "margin": -146.08,
+    "itemWebUrl": "https://www.ebay.com/itm/237231860106?_skw=sealed+new+xbox+series+x+console&hash=item373c1ee98a:g:hbkAAeSwauVrFeEk&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nyk82%2Fj4Nc2LIM8OL%2BIcz5VtUAj%2Fnapi%2BJcl%2Bd3b7hDTSNy1SVWPT330dqH2C6usEH0mn9dKvuPgTHg1%2FQedN73FtxOj%2B4%2FTLYr7i0UaO1xLupN9p7hNThRfnJ62NFVpP7MVHW2XOdRa4jN7ORn%2FCMQ9EKeeEXC54jOrGc3qgPJgnAwVJFH8oSe76PHAfh%2B%2BTSCoszFc1OuXsT6BCPJFlOIjqlDDpSr1SQk2bZDC%2F2gJ%2B75mThcEQu%2F4%2B9i2wywK%2B7A8Qj2cXIvPNh5ieWspgsOxi0nBj9fGk2wK6MbMrtbqXNZDQvcFBd1TLsqAO0UoE%3D",
+    "clusterMedian": 1774.95,
+    "spreadPct": 0.07,
+    "marginPct": -0.14,
+    "margin": -249.44,
     "signals": [],
     "sellerOk": true
   },
@@ -238,13 +242,125 @@
       "feedbackPct": 93.3,
       "feedbackCount": 282
     },
-    "itemWebUrl": "https://www.ebay.com/itm/880169943698?_skw=sealed+new+xbox+series+x+console&hash=itemccee378292:g:jKoAAeSwID1rD3iB&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nO%2FyDk4wqK7%2F3puj1CVRs2fLz1HGEmVHmdlaHjURyM4sI%2FbzO0s7Skx%2Fb5UVkomad8xhdmjgL6Vw%2BiK0FNR3CcQsGS%2BLZnxsBADGX%2BDgbT%2FxDBjGaqaTjb3PQgDDlLS5oiAgjfq6Okv%2B2GVl958rQD4TwhAjd4ir0DlDXRFPaY6EhGf3tl8EjaE1pNACjVb50cjkjiV%2B990tFjbe9ws74%2BwnHYXTs3d%2BGmvGJxaMtqIiyG9rrkAJvy63NlBgISDKPTN8EUexBOIPtkmXBTmo%2B6RaUD4Bu9JaloKBl1Dd%2FS9WcH8wXaC7qlj63W7ih70ew%3D",
-    "clusterMedian": 1549.9,
-    "spreadPct": 0.032,
-    "marginPct": -0.175,
-    "margin": -284.09,
+    "itemWebUrl": "https://www.ebay.com/itm/880169943698?_skw=sealed+new+xbox+series+x+console&hash=itemccee378292:g:jKoAAeSwID1rD3iB&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nO%2FyDk4wqK7%2F3puj1CVRs2fLz1HGEmVHmdlaHjURyM4sI%2FbzO0s7Skx%2Fb5UVkomad8xhdmjgL6Vw%2BiK0FNR3CcQsGS%2BLZnxsBADGX%2BDgbT%2FxDBjGaqaTjb3PQgDDlLS5rKUqyVv6zbicWftz4vxWP4JfX6wLy%2FRgbvjOsbyBgyu%2FaVhFqG28ApWNmWEKHiXntj9ufZ%2B2lC78UJVe2kkCvJ%2B3HvFoTmDcYYLmD1U7PHOb1G35lLtd7XRKseCR%2Bp9PBqeY%2F1G%2F6S%2FHne7HihBwmeMtVTAW46wFs2hSqw3K1mH4djAxsuunucEl0KR3xOlYw%3D",
+    "clusterMedian": 1599.5,
+    "spreadPct": 0.062,
+    "marginPct": -0.149,
+    "margin": -240.93,
     "signals": [],
     "sellerOk": false
+  },
+  {
+    "id": "v1|820424580393|0",
+    "title": "Sony PlayStation 5 Slim Disc\u00a0Edition 1TB Console PS5 New Sealed - SHIPS NOW",
+    "category": "Consoles",
+    "price": 860.0,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": true,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 100.0,
+      "feedbackCount": 341
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/820424580393?_skw=sealed+new+sony+playstation+5+slim+console&hash=itembf051d9d29:g:VLsAAeSwmVVrD5YE",
+    "clusterMedian": 924.99,
+    "spreadPct": 0.07,
+    "marginPct": -0.15,
+    "margin": -139.76,
+    "signals": [
+      "best_offer"
+    ],
+    "sellerOk": true
+  },
+  {
+    "id": "v1|185223422700|0",
+    "title": "apple airpods pro new in box sealed",
+    "category": "Apple Accessories",
+    "price": 170.0,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": true,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 100.0,
+      "feedbackCount": 43
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/185223422700?_skw=sealed+new+airpods+pro&hash=item2b202d22ec:g:zt8AAOSw-W5hvAo0",
+    "clusterMedian": 200.0,
+    "spreadPct": 0.15,
+    "marginPct": -0.151,
+    "margin": -28.75,
+    "signals": [
+      "below_cluster",
+      "best_offer"
+    ],
+    "sellerOk": false
+  },
+  {
+    "id": "v1|336931977891|0",
+    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 New Sealed - SHIPS NOW",
+    "category": "Consoles",
+    "price": 789.0,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": false,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 100.0,
+      "feedbackCount": 96
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/336931977891?_skw=sealed+new+sony+playstation+5+slim+console&hash=item4e72b5faa3:g:6CoAAeSw841rFNsn",
+    "clusterMedian": 839.99,
+    "spreadPct": 0.061,
+    "marginPct": -0.16,
+    "margin": -137.38,
+    "signals": [],
+    "sellerOk": true
+  },
+  {
+    "id": "v1|377662450518|0",
+    "title": "Milwaukee 3697-24PO M18 FUEL 4-Tool Combo Kit w/ PACKOUT Rolling Box",
+    "category": "Power Tools",
+    "price": 976.67,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": false,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 99.8,
+      "feedbackCount": 198013
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/377662450518?_skw=sealed+new+milwaukee+tool+combo&hash=item57ee6fab56:g:nxUAAeSwXzNrAItf",
+    "clusterMedian": 1024.34,
+    "spreadPct": 0.047,
+    "marginPct": -0.169,
+    "margin": -178.75,
+    "signals": [],
+    "sellerOk": true
+  },
+  {
+    "id": "v1|960281240143|0",
+    "title": "Sony PlayStation 5 Slim Digital Edition 825GB Console PS5 SEALED - Ships Today\u2705",
+    "category": "Consoles",
+    "price": 788.0,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": true,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 100.0,
+      "feedbackCount": 115
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/960281240143?_skw=sealed+new+sony+playstation+5+slim+console&hash=itemdf9538e24f:g:qT8AAeSwId1rFbXR",
+    "clusterMedian": 829.95,
+    "spreadPct": 0.051,
+    "marginPct": -0.17,
+    "margin": -145.04,
+    "signals": [
+      "best_offer"
+    ],
+    "sellerOk": true
   },
   {
     "id": "v1|940103946908|0",
@@ -281,10 +397,10 @@
       "feedbackCount": 724
     },
     "itemWebUrl": "https://www.ebay.com/itm/307321426793?_skw=sealed+new+xbox+series+x+console&hash=item478dc8d369:g:fJ0AAeSw9iBrAoVh",
-    "clusterMedian": 1189.0,
-    "spreadPct": 0.034,
-    "marginPct": -0.178,
-    "margin": -220.74,
+    "clusterMedian": 1184.0,
+    "spreadPct": 0.03,
+    "marginPct": -0.181,
+    "margin": -225.1,
     "signals": [
       "best_offer"
     ],
@@ -333,31 +449,31 @@
     "sellerOk": true
   },
   {
-    "id": "v1|168909952453|0",
-    "title": "Sony PlayStation 5 PS5 Slim Disc Edition 1TB Console *NEW SEALED FAST SHIPPING*",
+    "id": "v1|287782058573|0",
+    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 Sealed New FREE SHIP",
     "category": "Consoles",
-    "price": 889.99,
+    "price": 799.99,
     "condition": "New",
     "listingType": "Buy It Now",
     "bestOffer": true,
     "watchers": 0,
     "seller": {
-      "feedbackPct": 100.0,
-      "feedbackCount": 173
+      "feedbackPct": 99.4,
+      "feedbackCount": 536
     },
-    "itemWebUrl": "https://www.ebay.com/itm/168909952453?_skw=sealed+new+sony+playstation+5+slim+console&hash=item2753d155c5:g:qyUAAeSw5QFrFgNm",
-    "clusterMedian": 910.0,
-    "spreadPct": 0.022,
+    "itemWebUrl": "https://www.ebay.com/itm/287782058573?_skw=sealed+new+sony+playstation+5+slim+console&hash=item430125ba4d:g:mBAAAeSwVEVrFG5S",
+    "clusterMedian": 819.95,
+    "spreadPct": 0.024,
     "marginPct": -0.192,
-    "margin": -185.04,
+    "margin": -166.63,
     "signals": [
       "best_offer"
     ],
     "sellerOk": true
   },
   {
-    "id": "v1|820446040614|0",
-    "title": "Sony PlayStation 5 Slim Digital Edition 825GB Console PS5 New Sealed",
+    "id": "v1|960283215217|0",
+    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 Sealed - fast ship",
     "category": "Consoles",
     "price": 799.95,
     "condition": "New",
@@ -366,128 +482,40 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 100.0,
-      "feedbackCount": 259
+      "feedbackCount": 341
     },
-    "itemWebUrl": "https://www.ebay.com/itm/820446040614?_skw=sealed+new+sony+playstation+5+slim+console&hash=itembf06651226:g:WlUAAeSwRi5rEVDs",
-    "clusterMedian": 818.98,
-    "spreadPct": 0.023,
-    "marginPct": -0.193,
-    "margin": -167.43,
+    "itemWebUrl": "https://www.ebay.com/itm/960283215217?_skw=sealed+new+sony+playstation+5+slim+console&hash=itemdf95570571:g:CgcAAeSwccZrFnuB",
+    "clusterMedian": 819.95,
+    "spreadPct": 0.024,
+    "marginPct": -0.192,
+    "margin": -166.59,
     "signals": [],
     "sellerOk": true
   },
   {
-    "id": "v1|128237099386|0",
-    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 New Sealed & FREE SHIP",
+    "id": "v1|206751994820|0",
+    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 New Sealed *Fast Ship*",
     "category": "Consoles",
-    "price": 799.0,
+    "price": 799.98,
     "condition": "New",
     "listingType": "Buy It Now",
     "bestOffer": false,
     "watchers": 0,
     "seller": {
-      "feedbackPct": 99.6,
-      "feedbackCount": 404
+      "feedbackPct": 99.4,
+      "feedbackCount": 950
     },
-    "itemWebUrl": "https://www.ebay.com/itm/128237099386?_skw=sealed+new+sony+playstation+5+slim+console&hash=item1ddb86d97a:g:POoAAeSwyDxrFbyg",
-    "clusterMedian": 814.97,
-    "spreadPct": 0.02,
-    "marginPct": -0.196,
-    "margin": -169.9,
+    "itemWebUrl": "https://www.ebay.com/itm/206751994820?_skw=sealed+new+sony+playstation+5+slim+console&hash=item30236113c4:g:oREAAeSwpxBrFiuC",
+    "clusterMedian": 819.95,
+    "spreadPct": 0.024,
+    "marginPct": -0.192,
+    "margin": -166.62,
     "signals": [],
     "sellerOk": true
   },
   {
-    "id": "v1|227650188876|0",
+    "id": "v1|237232303269|0",
     "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 NEW Sealed - FAST SHIP",
-    "category": "Consoles",
-    "price": 799.99,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": false,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 100.0,
-      "feedbackCount": 268
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/227650188876?_skw=sealed+new+sony+playstation+5+slim+console&hash=item350102364c:g:YvQAAeSwI4lrFgV9",
-    "clusterMedian": 814.97,
-    "spreadPct": 0.018,
-    "marginPct": -0.197,
-    "margin": -170.97,
-    "signals": [],
-    "sellerOk": true
-  },
-  {
-    "id": "v1|920225594865|0",
-    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 New Sealed & FREE SHIP",
-    "category": "Consoles",
-    "price": 799.99,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": false,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 0.0,
-      "feedbackCount": 25
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/920225594865?_skw=sealed+new+sony+playstation+5+slim+console&hash=itemd641b83df1:g:YuQAAeSwrplrFcdn",
-    "clusterMedian": 814.97,
-    "spreadPct": 0.018,
-    "marginPct": -0.197,
-    "margin": -170.97,
-    "signals": [],
-    "sellerOk": false
-  },
-  {
-    "id": "v1|407415493856|0",
-    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 New Sealed & FREE SHIP",
-    "category": "Consoles",
-    "price": 799.99,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": true,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 100.0,
-      "feedbackCount": 50
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/407415493856?_skw=sealed+new+sony+playstation+5+slim+console&hash=item5edbdb14e0:g:w24AAeSwgG9rFbfw",
-    "clusterMedian": 814.97,
-    "spreadPct": 0.018,
-    "marginPct": -0.197,
-    "margin": -170.97,
-    "signals": [
-      "best_offer"
-    ],
-    "sellerOk": true
-  },
-  {
-    "id": "v1|407415826123|0",
-    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 New Sealed *Fast Ship*",
-    "category": "Consoles",
-    "price": 799.95,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": true,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 99.5,
-      "feedbackCount": 596
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/407415826123?_skw=sealed+new+sony+playstation+5+slim+console&hash=item5edbe026cb:g:~zYAAeSw-RlrFfMu",
-    "clusterMedian": 814.97,
-    "spreadPct": 0.018,
-    "marginPct": -0.197,
-    "margin": -170.92,
-    "signals": [
-      "best_offer"
-    ],
-    "sellerOk": true
-  },
-  {
-    "id": "v1|900151656434|0",
-    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 New Sealed *Fast Ship*",
     "category": "Consoles",
     "price": 800.0,
     "condition": "New",
@@ -496,103 +524,37 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 100.0,
-      "feedbackCount": 270
+      "feedbackCount": 675
     },
-    "itemWebUrl": "https://www.ebay.com/itm/900151656434?_skw=sealed+new+sony+playstation+5+slim+console&hash=itemd195383ff2:g:qFUAAeSw7n9rFgC3",
-    "clusterMedian": 814.97,
-    "spreadPct": 0.018,
-    "marginPct": -0.197,
-    "margin": -170.98,
+    "itemWebUrl": "https://www.ebay.com/itm/237232303269?_skw=sealed+new+sony+playstation+5+slim+console&hash=item373c25aca5:g:g20AAeSw5iprFifn",
+    "clusterMedian": 819.95,
+    "spreadPct": 0.024,
+    "marginPct": -0.192,
+    "margin": -166.64,
     "signals": [],
     "sellerOk": true
   },
   {
-    "id": "v1|185223422700|0",
-    "title": "apple airpods pro new in box sealed",
-    "category": "Apple Accessories",
-    "price": 170.0,
+    "id": "v1|940147125598|0",
+    "title": "Sony PlayStation 5 Slim Digital Edition 825GB Console PS5 Sealed",
+    "category": "Consoles",
+    "price": 799.99,
     "condition": "New",
     "listingType": "Buy It Now",
     "bestOffer": true,
     "watchers": 0,
     "seller": {
-      "feedbackPct": 100.0,
-      "feedbackCount": 43
+      "feedbackPct": 99.8,
+      "feedbackCount": 3687
     },
-    "itemWebUrl": "https://www.ebay.com/itm/185223422700?_skw=sealed+new+airpods+pro&hash=item2b202d22ec:g:zt8AAOSw-W5hvAo0",
-    "clusterMedian": 189.5,
-    "spreadPct": 0.103,
-    "marginPct": -0.199,
-    "margin": -37.88,
-    "signals": [
-      "below_cluster",
-      "best_offer"
-    ],
-    "sellerOk": false
-  },
-  {
-    "id": "v1|227617319524|0",
-    "title": "Xbox Series X X25 Special Edition 25th Anniversary Console NEW IN HAND SEALED",
-    "category": "Consoles",
-    "price": 1899.99,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": false,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 100.0,
-      "feedbackCount": 2560
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/227617319524?_skw=sealed+new+xbox+series+x+console&hash=item34ff0caa64:g:ep0AAeSwMbpq-zXZ",
-    "clusterMedian": 1899.99,
-    "spreadPct": 0.0,
-    "marginPct": -0.2,
-    "margin": -409.5,
-    "signals": [],
-    "sellerOk": true
-  },
-  {
-    "id": "v1|920226170054|0",
-    "title": "Sony PlayStation 5 PS5 Slim Disc Edition Console 1TB Brand New Sealed",
-    "category": "Consoles",
-    "price": 899.99,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": true,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 98.7,
-      "feedbackCount": 489
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/920226170054?_skw=sealed+new+sony+playstation+5+slim+console&hash=itemd641c104c6:g:5bYAAeSwkARrFgOO",
-    "clusterMedian": 910.0,
-    "spreadPct": 0.011,
-    "marginPct": -0.201,
-    "margin": -195.79,
+    "itemWebUrl": "https://www.ebay.com/itm/940147125598?_skw=sealed+new+sony+playstation+5+slim+console&hash=itemdae522ad5e:g:DiMAAeSwFsRrFeZo",
+    "clusterMedian": 820.0,
+    "spreadPct": 0.024,
+    "marginPct": -0.192,
+    "margin": -166.59,
     "signals": [
       "best_offer"
     ],
-    "sellerOk": true
-  },
-  {
-    "id": "v1|198843644473|0",
-    "title": "Microsoft Xbox Series X 25th Anniversary 1TB Green Console FACTORY SEALED",
-    "category": "Consoles",
-    "price": 1700.0,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": false,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 98.2,
-      "feedbackCount": 909
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/198843644473?_skw=sealed+new+xbox+series+x+console&hash=item2e4c013a39:g:Xm0AAeSwgnRrEd~r",
-    "clusterMedian": 1700.0,
-    "spreadPct": 0.0,
-    "marginPct": -0.201,
-    "margin": -368.5,
-    "signals": [],
     "sellerOk": true
   },
   {
@@ -617,23 +579,23 @@
     "sellerOk": false
   },
   {
-    "id": "v1|267865448962|0",
-    "title": "Xbox Series X25 Limited Edition Console 25th Anniversary - Brand New Sealed",
+    "id": "v1|198843644473|0",
+    "title": "Microsoft Xbox Series X 25th Anniversary 1TB Green Console FACTORY SEALED",
     "category": "Consoles",
-    "price": 1549.9,
+    "price": 1700.0,
     "condition": "New",
     "listingType": "Buy It Now",
     "bestOffer": false,
     "watchers": 0,
     "seller": {
-      "feedbackPct": 100.0,
-      "feedbackCount": 1685
+      "feedbackPct": 98.2,
+      "feedbackCount": 909
     },
-    "itemWebUrl": "https://www.ebay.com/itm/267865448962?_skw=sealed+new+xbox+series+x+console&hash=item3e5e066202:g:bDQAAeSwi-hrFdYv",
-    "clusterMedian": 1549.9,
+    "itemWebUrl": "https://www.ebay.com/itm/198843644473?_skw=sealed+new+xbox+series+x+console&hash=item2e4c013a39:g:Xm0AAeSwgnRrEd~r",
+    "clusterMedian": 1700.0,
     "spreadPct": 0.0,
-    "marginPct": -0.202,
-    "margin": -337.73,
+    "marginPct": -0.201,
+    "margin": -368.5,
     "signals": [],
     "sellerOk": true
   },
@@ -648,107 +610,126 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 100.0,
-      "feedbackCount": 1071
+      "feedbackCount": 1073
     },
     "itemWebUrl": "https://www.ebay.com/itm/117557490753?_skw=sealed+new+sony+playstation+5+slim+console&hash=item1b5ef8f441:g:K7EAAeSwgG5rE3zu",
-    "clusterMedian": 818.98,
-    "spreadPct": 0.011,
-    "marginPct": -0.203,
-    "margin": -178.23,
+    "clusterMedian": 820.0,
+    "spreadPct": 0.012,
+    "marginPct": -0.202,
+    "margin": -177.34,
     "signals": [
       "best_offer"
     ],
     "sellerOk": true
   },
   {
-    "id": "v1|206750572746|0",
-    "title": "PS5 Slim Disc Blu-Ray Console 1 TB Sony PlayStation 5 New Sealed SHIPS NOW",
+    "id": "v1|366862820829|0",
+    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 New Sealed - SHIPS NOW",
     "category": "Consoles",
-    "price": 937.5,
+    "price": 829.99,
     "condition": "New",
     "listingType": "Buy It Now",
     "bestOffer": true,
     "watchers": 0,
     "seller": {
       "feedbackPct": 100.0,
-      "feedbackCount": 210
+      "feedbackCount": 26
     },
-    "itemWebUrl": "https://www.ebay.com/itm/206750572746?_skw=sealed+new+sony+playstation+5+slim+console&hash=item30234b60ca:g:lC4AAeSw4YRrD7zp&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7nZ5ryi5gWTDKbl24c33Fx8i6N%2Be1pzKPaJzppxzJ3lveK9DZx5S%2FP%2BjyFcwsiZQoQGf0EDUEvS2OIkikvFbUebYigQvKipdFbLztSq8DxIyU8oRaIAO%2FsTlc306iNHm4hx0zx014ERgjl6bwWRZoMzW4S8brj0rSkbPj94TFGZ7WwufpkPA15suzZo8Ejw8bOy8J%2BA4NQYd8Clh6A626vmkXr6HASSSYhMXS8H44Db4lwSkzOOfIOAIjQbSfjAGfa0fbq%2FtKauH0ag2TY6%2B%2Bme3WLYP8VNYXfm8CD9GCbUzOtPyFFUN3xTwJ2avmiXnMv92KLVXC4P6U3FK%2FiqVvv4",
-    "clusterMedian": 943.75,
-    "spreadPct": 0.007,
-    "marginPct": -0.204,
-    "margin": -206.75,
-    "signals": [
-      "best_offer"
-    ],
-    "sellerOk": true
-  },
-  {
-    "id": "v1|820432021922|0",
-    "title": "Sony PlayStation 5 PS5 Slim Disc Edition Console 1 TB Brand New Factory Sealed",
-    "category": "Consoles",
-    "price": 899.99,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": true,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 100.0,
-      "feedbackCount": 48
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/820432021922?_skw=sealed+new+sony+playstation+5+slim+console&hash=itembf058f29a2:g:JOcAAeSwHS1rD03O",
-    "clusterMedian": 905.0,
-    "spreadPct": 0.006,
-    "marginPct": -0.205,
-    "margin": -200.14,
+    "itemWebUrl": "https://www.ebay.com/itm/366862820829?_skw=sealed+new+sony+playstation+5+slim+console&hash=item556aba65dd:g:4A4AAeSwkUhrFOux",
+    "clusterMedian": 839.99,
+    "spreadPct": 0.012,
+    "marginPct": -0.202,
+    "margin": -181.45,
     "signals": [
       "best_offer"
     ],
     "sellerOk": false
   },
   {
-    "id": "v1|327494542002|0",
-    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 New Sealed & FREE SHIP",
+    "id": "v1|366864651448|0",
+    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 Sealed New FREE SHIP",
     "category": "Consoles",
-    "price": 809.95,
+    "price": 814.97,
     "condition": "New",
     "listingType": "Buy It Now",
     "bestOffer": false,
     "watchers": 0,
     "seller": {
       "feedbackPct": 100.0,
-      "feedbackCount": 1441
+      "feedbackCount": 334
     },
-    "itemWebUrl": "https://www.ebay.com/itm/327494542002?_skw=sealed+new+sony+playstation+5+slim+console&hash=item4c403222b2:g:5-YAAeSwhZRrFbFT",
-    "clusterMedian": 814.97,
+    "itemWebUrl": "https://www.ebay.com/itm/366864651448?_skw=sealed+new+sony+playstation+5+slim+console&hash=item556ad654b8:g:RBMAAeSw0AZrE4SS",
+    "clusterMedian": 819.95,
     "spreadPct": 0.006,
     "marginPct": -0.207,
-    "margin": -181.67,
+    "margin": -182.74,
     "signals": [],
     "sellerOk": true
   },
   {
-    "id": "v1|960281987471|0",
-    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 NEW Sealed - In Hand",
+    "id": "v1|820445193847|0",
+    "title": "Sony PlayStation 5 Slim Disc\u00a0Edition 1TB Console PS5 New Sealed - SHIPS NOW",
     "category": "Consoles",
-    "price": 880.0,
+    "price": 924.99,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": false,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 100.0,
+      "feedbackCount": 432
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/820445193847?_skw=sealed+new+sony+playstation+5+slim+console&hash=itembf06582677:g:DSIAAeSw3JxrEaA~&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7kaHSl8IkLZLkSbC3xvSsjcpA5hJ%2BQVFIJ6AWey4g6NpTwhKHNEji2MK7%2B2fEAW5qJJ%2FOBnUhsPjJXJGVbSjfFHXeUUQW2O5%2BO%2BfJYXw0QYVbQcDQBRb2CAES4pqcL7REPTqpMOxTkPw1SmXVrjN%2BAWvTKtVsDyhDeVSYSQZu1uRFeySf9HTzfxr1ElIJr0NZ8iDFqAj7J%2F8hwHk%2Fq1jMcQONNcIG5f50mcUjl8sIhr3nJ7SfE22%2FABKTxRzc1c7UXPGipSsnMx1nBvovsXTd0d24TQQzMcfd5rz43%2BP%2FuVfb0UBps1yrnI7M0vxBJW%2BaqyNWuHdJcETKGkMLj3k3AD",
+    "clusterMedian": 924.99,
+    "spreadPct": 0.0,
+    "marginPct": -0.209,
+    "margin": -209.62,
+    "signals": [],
+    "sellerOk": true
+  },
+  {
+    "id": "v1|860200813817|0",
+    "title": "Sony PlayStation 5 Slim Disc\u00a0Edition | 1TB Console PS5 | New Sealed",
+    "category": "Consoles",
+    "price": 889.99,
     "condition": "New",
     "listingType": "Buy It Now",
     "bestOffer": true,
     "watchers": 0,
     "seller": {
-      "feedbackPct": 100.0,
-      "feedbackCount": 159
+      "feedbackPct": 99.7,
+      "feedbackCount": 348
     },
-    "itemWebUrl": "https://www.ebay.com/itm/960281987471?_skw=sealed+new+sony+playstation+5+slim+console&hash=itemdf9544498f:g:3DAAAeSw4YRrFgT5",
-    "clusterMedian": 880.0,
+    "itemWebUrl": "https://www.ebay.com/itm/860200813817?_skw=sealed+new+sony+playstation+5+slim+console&hash=itemc847f6c4f9:g:hdgAAeSw40drEzfn",
+    "clusterMedian": 889.99,
     "spreadPct": 0.0,
     "marginPct": -0.21,
-    "margin": -200.4,
+    "margin": -202.45,
     "signals": [
       "best_offer"
     ],
     "sellerOk": true
+  },
+  {
+    "id": "v1|801013789037|0",
+    "title": "Sony PlayStation 5 PS5 Slim Disc Edition 1TB Console *NEW SEALED FAST SHIPPING*",
+    "category": "Consoles",
+    "price": 889.99,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": false,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 95.5,
+      "feedbackCount": 108
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/801013789037?_skw=sealed+new+sony+playstation+5+slim+console&hash=itemba8024716d:g:~eMAAeSwjm5rFlaR",
+    "clusterMedian": 889.99,
+    "spreadPct": 0.0,
+    "marginPct": -0.21,
+    "margin": -202.45,
+    "signals": [],
+    "sellerOk": false
   },
   {
     "id": "v1|227643525806|0",
@@ -772,131 +753,175 @@
     "sellerOk": true
   },
   {
-    "id": "v1|137990292989|0",
-    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 New Sealed - SHIPS NOW",
-    "category": "Consoles",
-    "price": 830.0,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": false,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 100.0,
-      "feedbackCount": 187
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/137990292989?_skw=sealed+new+sony+playstation+5+slim+console&hash=item2020dcc5fd:g:WyMAAeSw3B9rFcRe",
-    "clusterMedian": 829.99,
-    "spreadPct": -0.0,
-    "marginPct": -0.211,
-    "margin": -190.16,
-    "signals": [],
-    "sellerOk": true
-  },
-  {
-    "id": "v1|128235260596|0",
-    "title": "Sony Playstation 5 Slim Digital\u00a0Edition 825GB - Sealed Brand NEW -  PS5 Console",
-    "category": "Consoles",
-    "price": 818.98,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": false,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 100.0,
-      "feedbackCount": 3216
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/128235260596?_skw=sealed+new+sony+playstation+5+slim+console&hash=item1ddb6acab4:g:QucAAeSwyfFrFEi6&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7lMjCkO7T2KIaSjOlCrViXkPogKjP6xauCZTARLqAxpTZlWB9owucRwD7GWkxGO17S6OMt5kKITHIz%2BkkN0yag2%2FSqsJvRTvRqnm5wgEZH6WAPA%2FRhayTCx9qY1vLK%2B8297aNkZ97nlpjzxtFN0fJp89YTA0kbZ%2BgI1PhAUCZdW4ipdKbh%2BaQNADbo7DheI62rIlBprsoZ3KqWfJM%2Fznh6eCnInmAxEf%2FDwzkJd4rweW%2BPKjj1ScJf0jNtQp3AGA53DYBOw8rya6LxtfIm2XcJNWVr%2FgVzaz8balEC2HkGG8EXrMwgQ0StjDiVZ2qlAO7V%2BZSndYUlLOQOMYL8ZTwV9",
-    "clusterMedian": 818.98,
-    "spreadPct": 0.0,
-    "marginPct": -0.211,
-    "margin": -187.89,
-    "signals": [],
-    "sellerOk": true
-  },
-  {
-    "id": "v1|237231510363|0",
-    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 New Sealed *SHIPS NOW*",
-    "category": "Consoles",
-    "price": 829.99,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": false,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 100.0,
-      "feedbackCount": 248
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/237231510363?_skw=sealed+new+sony+playstation+5+slim+console&hash=item373c19935b:g:glgAAeSwjzRrFaPQ",
-    "clusterMedian": 829.99,
-    "spreadPct": 0.0,
-    "marginPct": -0.211,
-    "margin": -190.15,
-    "signals": [],
-    "sellerOk": true
-  },
-  {
-    "id": "v1|940147872011|0",
+    "id": "v1|801014124833|0",
     "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 New Sealed & FREE SHIP",
     "category": "Consoles",
-    "price": 814.95,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": false,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 99.3,
-      "feedbackCount": 381
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/940147872011?_skw=sealed+new+sony+playstation+5+slim+console&hash=itemdae52e110b:g:odQAAeSwDVlrFIBK",
-    "clusterMedian": 814.97,
-    "spreadPct": 0.0,
-    "marginPct": -0.212,
-    "margin": -187.05,
-    "signals": [],
-    "sellerOk": true
-  },
-  {
-    "id": "v1|860210537574|0",
-    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 NEW Sealed - FAST SHIP",
-    "category": "Consoles",
-    "price": 815.0,
+    "price": 819.95,
     "condition": "New",
     "listingType": "Buy It Now",
     "bestOffer": true,
     "watchers": 0,
     "seller": {
       "feedbackPct": 100.0,
-      "feedbackCount": 125
+      "feedbackCount": 277
     },
-    "itemWebUrl": "https://www.ebay.com/itm/860210537574?_skw=sealed+new+sony+playstation+5+slim+console&hash=itemc8488b2466:g:S2YAAeSwwFBrFfob",
-    "clusterMedian": 814.97,
-    "spreadPct": -0.0,
-    "marginPct": -0.212,
-    "margin": -187.1,
+    "itemWebUrl": "https://www.ebay.com/itm/801014124833?_skw=sealed+new+sony+playstation+5+slim+console&hash=itemba80299121:g:fS8AAeSwq4trFnST",
+    "clusterMedian": 819.95,
+    "spreadPct": 0.0,
+    "marginPct": -0.211,
+    "margin": -188.09,
     "signals": [
       "best_offer"
     ],
     "sellerOk": true
   },
   {
-    "id": "v1|198848009750|0",
-    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 Sealed New FREE SHIP",
+    "id": "v1|137990922274|0",
+    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 New Sealed & FREE SHIP",
     "category": "Consoles",
-    "price": 814.99,
+    "price": 819.0,
     "condition": "New",
     "listingType": "Buy It Now",
     "bestOffer": false,
     "watchers": 0,
     "seller": {
       "feedbackPct": 100.0,
-      "feedbackCount": 1334
+      "feedbackCount": 457
     },
-    "itemWebUrl": "https://www.ebay.com/itm/198848009750?_skw=sealed+new+sony+playstation+5+slim+console&hash=item2e4c43d616:g:kGUAAeSw5iprFM6k&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7nl3DTJINAfxI6eA1%2B2bZtoFKhwZiyDlL0xGdCZismBsbLTQyt4dINsCWOe5GxvmwNeQTTFdRAxfjAaXSdFTuhmg%2BMVtKExxZApY61p0ANGlaH4WeGWncD%2Fbi7yL4WlH7HUNCa%2Fkp3csC9Y1x7LH0u4NEy6ewX0FrPilUk02KgEvJLZmnp7Xdab2Lz%2FMKtjiD3K316HkPcBkGGRLQEoGOh%2BVMPtR43uLYGdmuNNujSp%2BTFiGrG8LEtDTJ%2BlGkRdrFIXEwS64QktIOpcnOF8a7yNSzleDRwm9QloYHZ9h21uXEJMZqKKK8LMFWegQA3OE2DHbrD9RkRGTK31i9kqvCHa",
-    "clusterMedian": 814.97,
+    "itemWebUrl": "https://www.ebay.com/itm/137990922274?_skw=sealed+new+sony+playstation+5+slim+console&hash=item2020e66022:g:tnkAAeSwPmlrFirx",
+    "clusterMedian": 819.95,
+    "spreadPct": 0.001,
+    "marginPct": -0.211,
+    "margin": -187.07,
+    "signals": [],
+    "sellerOk": true
+  },
+  {
+    "id": "v1|206738392618|0",
+    "title": "Sony PlayStation 5 PS5 Slim Digital Edition Console 825GB Brand New Sealed",
+    "category": "Consoles",
+    "price": 820.0,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": false,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 100.0,
+      "feedbackCount": 2060
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/206738392618?_skw=sealed+new+sony+playstation+5+slim+console&hash=item302291862a:g:eOYAAeSwbxBrDlN3&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7k6dyc2KnmoH1mZk2n8TSudC0FlBA1xlrRwP7mGM8VirolrhK%2FcmMIiHztCT7QVYXKaaO9rk3VHAwKDlJkEIkBMyFyFODggYi20xRO1tsQ1lGYOUBQTxHJz49EMcn2Qzq4dKB6Rygvx3FFclUE5udDb7bU8T%2BG8NCeY08r5%2Fchjy2UCtY%2F8%2BOyjHnRa5BrTsjGLGzWPBi5o7fGcwd0kht%2Fqxus3kh3PJvEzM57i6S34IoRjXjo453dhOpOtDSfKlvNH4Ap5r92NysCNn1JsTse%2BGru5sFCDSOtAy5QqIMVcS6fD3JOfsRRb4qYylvhnTWZlN7AeJSC%2FaRRGd4YS6SsK",
+    "clusterMedian": 820.0,
+    "spreadPct": 0.0,
+    "marginPct": -0.211,
+    "margin": -188.1,
+    "signals": [],
+    "sellerOk": true
+  },
+  {
+    "id": "v1|940144964991|0",
+    "title": "Sony PlayStation 5 PS5 Slim Digital Edition 825GB Console NEW SEALED SHIPS TODAY",
+    "category": "Consoles",
+    "price": 829.95,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": false,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 99.8,
+      "feedbackCount": 2770
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/940144964991?_skw=sealed+new+sony+playstation+5+slim+console&hash=itemdae501b57f:g:bEsAAeSwW6BrExS7",
+    "clusterMedian": 829.95,
+    "spreadPct": 0.0,
+    "marginPct": -0.211,
+    "margin": -190.14,
+    "signals": [],
+    "sellerOk": true
+  },
+  {
+    "id": "v1|801013685146|0",
+    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 New Sealed & FREE SHIP",
+    "category": "Consoles",
+    "price": 819.95,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": false,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 99.7,
+      "feedbackCount": 1489
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/801013685146?_skw=sealed+new+sony+playstation+5+slim+console&hash=itemba8022db9a:g:EFQAAeSw68VrFkxn",
+    "clusterMedian": 819.95,
+    "spreadPct": 0.0,
+    "marginPct": -0.211,
+    "margin": -188.09,
+    "signals": [],
+    "sellerOk": true
+  },
+  {
+    "id": "v1|920227488083|0",
+    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 New Sealed *Fast Ship*",
+    "category": "Consoles",
+    "price": 819.99,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": false,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 100.0,
+      "feedbackCount": 174
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/920227488083?_skw=sealed+new+sony+playstation+5+slim+console&hash=itemd641d52153:g:J2oAAeSwyfFrFndr",
+    "clusterMedian": 819.95,
     "spreadPct": -0.0,
     "marginPct": -0.212,
-    "margin": -187.09,
+    "margin": -188.13,
     "signals": [],
+    "sellerOk": true
+  },
+  {
+    "id": "v1|880184910793|0",
+    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 New Sealed - FAST SHIP",
+    "category": "Consoles",
+    "price": 819.99,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": false,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 100.0,
+      "feedbackCount": 308
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/880184910793?_skw=sealed+new+sony+playstation+5+slim+console&hash=itemccef1be3c9:g:g9AAAeSwR-lrE0jm",
+    "clusterMedian": 819.95,
+    "spreadPct": -0.0,
+    "marginPct": -0.212,
+    "margin": -188.13,
+    "signals": [],
+    "sellerOk": true
+  },
+  {
+    "id": "v1|860210276969|0",
+    "title": "Sony PlayStation 5 PS5 Console Slim Disc Edition 1TB Brand New Sealed SHIPS NOW!",
+    "category": "Consoles",
+    "price": 930.0,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": true,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 100.0,
+      "feedbackCount": 64
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/860210276969?_skw=sealed+new+sony+playstation+5+slim+console&hash=itemc848872a69:g:gNMAAeSwId1rFd3R",
+    "clusterMedian": 924.99,
+    "spreadPct": -0.005,
+    "marginPct": -0.213,
+    "margin": -215.01,
+    "signals": [
+      "best_offer"
+    ],
     "sellerOk": true
   },
   {
@@ -923,134 +948,92 @@
     "sellerOk": false
   },
   {
-    "id": "v1|900144586360|0",
-    "title": "Sony PlayStation 5 PS5 Slim Disc Edition Console 1 TB Brand New Factory Sealed",
+    "id": "v1|407415826123|0",
+    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 New Sealed *Fast Ship*",
     "category": "Consoles",
-    "price": 910.0,
+    "price": 824.95,
     "condition": "New",
     "listingType": "Buy It Now",
     "bestOffer": true,
     "watchers": 0,
     "seller": {
-      "feedbackPct": 100.0,
-      "feedbackCount": 154
+      "feedbackPct": 99.5,
+      "feedbackCount": 598
     },
-    "itemWebUrl": "https://www.ebay.com/itm/900144586360?_skw=sealed+new+sony+playstation+5+slim+console&hash=itemd194cc5e78:g:ugcAAeSwj9drEgj3&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7mF7LmOaNRoK2kIX8jyayjOATWrOxwh8%2BUrpzrh0cp40uWLq8cw%2Be7221k0m%2FdRr8pJEdSgkZeGyd85QZBm%2FReD8yvdcEKmY%2FK03lgAN4mybEtY6j7NcopgA1X0lo9hcBXJjTplQMWFJMZL7tABpmwcvEhr63jTvD%2By7%2BTjsz64EmPtcKzG4JxWorPNAfQsmeHeIRsihCNEkF0oRd%2FLHjGUtQEsNuyAKoDUJJCBfplhbfqGeqN%2FyvPoAza6G%2FeR7zlYYwqrD9m42fEehw6Oilw4bKISe5cjg9YxqOKdF3APwHMQzIRwzuvqk3MiHaWe2LMvG4y9II3A9fzs2wSNx0p7",
-    "clusterMedian": 905.0,
-    "spreadPct": -0.006,
-    "marginPct": -0.214,
-    "margin": -210.9,
-    "signals": [
-      "best_offer"
-    ],
-    "sellerOk": true
-  },
-  {
-    "id": "v1|860194956837|0",
-    "title": "PS5 Slim Disc Blu-Ray Console 1 TB Sony PlayStation 5 New Sealed SHIPS NOW",
-    "category": "Consoles",
-    "price": 950.0,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": false,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 100.0,
-      "feedbackCount": 64
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/860194956837?_skw=sealed+new+sony+playstation+5+slim+console&hash=itemc8479d6625:g:SvsAAeSwA~trD0Qf&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7lfgCgNVqTJEGB1i%2B5jP3aYFG5cM%2FQD2AUjHw2FLHa2ukmrVGfnsjIzObtUZiRDTz30NPFOfBVjUB14JzKd772OVykRWGQojAST5yTj8GK%2BRf77ZLH68F3U9M0nWfj5hF2wsLM9RLzY%2FJ86w0md4gocLNE%2FQNmZWhIii0YfLghpLMT696XeB1hAf%2Fu7JDt%2Bgz1c9Nnx7IDdrtrS2DhiAZkI1pBhM5wuvCtFEpePNo48POcBFrssrJYG3LPUGGygkUb50bI5C1yHSUkIKIhfniqXPDImedwz0Y9SjuQ4FrFDIYawqhrm%2Fsc6VDA1RWZiEayb8bXyMhoThO2bbtA7ne01",
-    "clusterMedian": 943.75,
-    "spreadPct": -0.007,
-    "marginPct": -0.214,
-    "margin": -220.19,
-    "signals": [],
-    "sellerOk": true
-  },
-  {
-    "id": "v1|880184910793|0",
-    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 New Sealed - FAST SHIP",
-    "category": "Consoles",
-    "price": 819.99,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": false,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 100.0,
-      "feedbackCount": 308
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/880184910793?_skw=sealed+new+sony+playstation+5+slim+console&hash=itemccef1be3c9:g:g9AAAeSwR-lrE0jm",
-    "clusterMedian": 814.97,
+    "itemWebUrl": "https://www.ebay.com/itm/407415826123?_skw=sealed+new+sony+playstation+5+slim+console&hash=item5edbe026cb:g:~zYAAeSw-RlrFfMu",
+    "clusterMedian": 819.95,
     "spreadPct": -0.006,
     "marginPct": -0.216,
-    "margin": -192.47,
+    "margin": -193.46,
+    "signals": [
+      "best_offer"
+    ],
+    "sellerOk": true
+  },
+  {
+    "id": "v1|307319498138|0",
+    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 New Sealed *Fast Ship*",
+    "category": "Consoles",
+    "price": 824.99,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": false,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 98.9,
+      "feedbackCount": 116
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/307319498138?_skw=sealed+new+sony+playstation+5+slim+console&hash=item478dab659a:g:eOUAAeSwUUdrFK9I&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7lQnIpriaQDFlYwCqjjqBClbLZiHy8i0DSvB0lpqjnA7wTJjIdcYgFJhY%2FZPWnyLMOrEY%2B%2B7XTWy5EwqgHAjB9wUaXQqEAwSKtgwi1vjFRdMD%2ByLwTvgE1LJRIOV2Z65LtbumWPOKaGVpIvytQDsiQn9pfAbKAV%2Bx8%2BvWwWpDKRBp3baYo5EuhkVZmWu45AsSO65ee50efi%2BXJPBwSM7%2FgOio%2B25SmUijG%2FjK68nRQKJm7ChjGftiB%2FBdxlCCDuq0KCC26Vj1MeTE6Y8zPDnPpIGQ6HIbBaruoGyX578Pr07CWA6dCPPBIsV4uUFckJ3Ffqim3sg6eBpS5ZEvT%2Bj4kL",
+    "clusterMedian": 819.95,
+    "spreadPct": -0.006,
+    "marginPct": -0.216,
+    "margin": -193.51,
     "signals": [],
     "sellerOk": true
   },
   {
-    "id": "v1|267865588156|0",
-    "title": "Sony PlayStation 5 PS5 Slim Digital Edition Console 825GB Brand New Sealed",
+    "id": "v1|198850703043|0",
+    "title": "\u2728Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 | Sealed | Ships Now",
     "category": "Consoles",
-    "price": 825.0,
+    "price": 849.99,
     "condition": "New",
     "listingType": "Buy It Now",
     "bestOffer": false,
     "watchers": 0,
     "seller": {
       "feedbackPct": 100.0,
-      "feedbackCount": 338
+      "feedbackCount": 1998
     },
-    "itemWebUrl": "https://www.ebay.com/itm/267865588156?_skw=sealed+new+sony+playstation+5+slim+console&hash=item3e5e0881bc:g:pPAAAeSwE0BrFgBn",
-    "clusterMedian": 818.98,
-    "spreadPct": -0.007,
-    "marginPct": -0.217,
-    "margin": -194.36,
+    "itemWebUrl": "https://www.ebay.com/itm/198850703043?_skw=sealed+new+sony+playstation+5+slim+console&hash=item2e4c6ceec3:g:ImIAAeSwzLZrFmrU&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7lJVr2lkC--NU%2F9RCbH16dFM16lecmpEuDDyTlYktjFYPR%2FJ5vDGCJivtP%2FtyTQwigNS5VVxBhyGXwR7jupJmVfe80xgm2bdhTM5I%2FNCHhYZpN7Gmp3MrAJs9AtbGcy6CC2zxA577cAsluJcJF0ZzHuqPO7u6%2FD7S64f1KkGTiLZAE6IjefU9w8KzU1WnEsqjVq0HJtjpg2z%2Bbw4CdjB8SbJoMC5pqDnVmsSKu9HOpY5fUuvuLEu6EAWqfdbYHeGQdHxfMUjVq6FK6MuS9TWHicN1xzkSt5sAoEo1jgMINEgnDYA15we1%2Bnbg1ZIWTVgBZDSxDjHIHC7wusXhYapCKD",
+    "clusterMedian": 839.99,
+    "spreadPct": -0.012,
+    "marginPct": -0.22,
+    "margin": -202.95,
     "signals": [],
     "sellerOk": true
   },
   {
-    "id": "v1|206738392618|0",
-    "title": "Sony PlayStation 5 PS5 Slim Digital Edition Console 825GB Brand New Sealed",
-    "category": "Consoles",
-    "price": 825.0,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": false,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 100.0,
-      "feedbackCount": 2060
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/206738392618?_skw=sealed+new+sony+playstation+5+slim+console&hash=item302291862a:g:eOYAAeSwbxBrDlN3&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7k6dyc2KnmoH1mZk2n8TSudC0FlBA1xlrRwP7mGM8VirolrhK%2FcmMIiHztCT7QVYXKaaO9rk3VHAwKDlJkEIkBMyFyFODggYi20xRO1tsQ1lGYOUBQTxHJz49EMcn2Qzq7oDc5Rio2VWDESySpR49ZNfRm2HNwQYguZfhzlE5OwsXogKgzE6AaTkCrLVzcmZDcz6wLSYqDOlrClA8zKkEyoezLZPLGDJqqkOZNplW5aVbtTK3Dup9%2BiknrSgndhnAYpy681Hol1hwVIgGEODdjpGPxH1URbCQNVZ8f7qN8q2tkyFxKFbci65f%2FBSJ5zXkFCCQenDP73yUAcFV1bIQYg",
-    "clusterMedian": 818.98,
-    "spreadPct": -0.007,
-    "marginPct": -0.217,
-    "margin": -194.36,
-    "signals": [],
-    "sellerOk": true
-  },
-  {
-    "id": "v1|227649644243|0",
-    "title": "Sony PlayStation 5 PS5 Slim Disc Edition Console 1TB Brand New Sealed",
-    "category": "Consoles",
-    "price": 920.0,
+    "id": "v1|377707414702|0",
+    "title": "Apple AirPods Pro 3 Brand New Sealed + FREE SHIPPING",
+    "category": "Apple Accessories",
+    "price": 165.0,
     "condition": "New",
     "listingType": "Buy It Now",
     "bestOffer": true,
     "watchers": 0,
     "seller": {
-      "feedbackPct": 98.5,
-      "feedbackCount": 2430
+      "feedbackPct": 100.0,
+      "feedbackCount": 1
     },
-    "itemWebUrl": "https://www.ebay.com/itm/227649644243?_skw=sealed+new+sony+playstation+5+slim+console&hash=item3500f9e6d3:g:KP8AAeSw-zBrFZOh",
-    "clusterMedian": 910.0,
-    "spreadPct": -0.011,
-    "marginPct": -0.218,
-    "margin": -217.3,
+    "itemWebUrl": "https://www.ebay.com/itm/377707414702?_skw=sealed+new+airpods+pro&hash=item57f11dc4ae:g:T6sAAeSwOuRrFIUJ",
+    "clusterMedian": 180.0,
+    "spreadPct": 0.083,
+    "marginPct": -0.22,
+    "margin": -40.78,
     "signals": [
       "best_offer"
     ],
-    "sellerOk": true
+    "sellerOk": false
   },
   {
     "id": "v1|820331517017|0",
@@ -1076,48 +1059,6 @@
     "sellerOk": true
   },
   {
-    "id": "v1|307319498138|0",
-    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 New Sealed *Fast Ship*",
-    "category": "Consoles",
-    "price": 824.99,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": false,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 98.9,
-      "feedbackCount": 116
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/307319498138?_skw=sealed+new+sony+playstation+5+slim+console&hash=item478dab659a:g:eOUAAeSwUUdrFK9I&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7lQnIpriaQDFlYwCqjjqBClbLZiHy8i0DSvB0lpqjnA7wTJjIdcYgFJhY%2FZPWnyLMOrEY%2B%2B7XTWy5EwqgHAjB9wUaXQqEAwSKtgwi1vjFRdMD%2ByLwTvgE1LJRIOV2Z65LtqAVBmXFiI6nZeA2g0JdAAOQyk9M%2F91MG2WcVmtUm6KjFA8gs2ffX%2BaH8JrJUI5GsGjDTqw%2B93%2BBkT%2BhJPve0m7dqaeuP7NozD9M6YjNpdb%2B53ApHT4I%2BqE%2B1RBHzff9JubuQdlaCbpr6CyrlNPrRcABRXTxVtWhP7o%2FbjMx91gegrO4pWEs1UaYYsf5%2Bh4JVHft9MuEyjrQLh396O%2F27l",
-    "clusterMedian": 814.97,
-    "spreadPct": -0.012,
-    "marginPct": -0.221,
-    "margin": -197.84,
-    "signals": [],
-    "sellerOk": true
-  },
-  {
-    "id": "v1|336931854508|0",
-    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 New Sealed & FREE SHIP",
-    "category": "Consoles",
-    "price": 824.99,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": false,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 0.0,
-      "feedbackCount": 75
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/336931854508?_skw=sealed+new+sony+playstation+5+slim+console&hash=item4e72b418ac:g:vwEAAeSwvY9rFgdB",
-    "clusterMedian": 814.97,
-    "spreadPct": -0.012,
-    "marginPct": -0.221,
-    "margin": -197.84,
-    "signals": [],
-    "sellerOk": false
-  },
-  {
     "id": "v1|237193388967|0",
     "title": "Xbox Series X Halo Infinite Limited Edition 1TB Console Brand New Sealed",
     "category": "Consoles",
@@ -1128,7 +1069,7 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 100.0,
-      "feedbackCount": 110007
+      "feedbackCount": 110008
     },
     "itemWebUrl": "https://www.ebay.com/itm/237193388967?_skw=sealed+new+xbox+series+x+console&hash=item3739d3e3a7:g:44IAAeSwUqNq~4uT",
     "clusterMedian": 1649.47,
@@ -1139,23 +1080,23 @@
     "sellerOk": true
   },
   {
-    "id": "v1|237229970939|0",
-    "title": "Sony PlayStation 5 PS5 Disc Edition 1TB Slim Console Brand New Factory Sealed",
+    "id": "v1|940135246595|0",
+    "title": "NEW Microsoft Xbox Series X Console 1TB SSD - Diablo IV Bundle *Factory Sealed*",
     "category": "Consoles",
-    "price": 929.99,
+    "price": 1219.0,
     "condition": "New",
     "listingType": "Buy It Now",
     "bestOffer": false,
     "watchers": 0,
     "seller": {
       "feedbackPct": 100.0,
-      "feedbackCount": 125
+      "feedbackCount": 261
     },
-    "itemWebUrl": "https://www.ebay.com/itm/237229970939?_skw=sealed+new+sony+playstation+5+slim+console&hash=item373c0215fb:g:PYoAAeSwoiNrDwZo",
-    "clusterMedian": 910.0,
-    "spreadPct": -0.022,
-    "marginPct": -0.226,
-    "margin": -228.04,
+    "itemWebUrl": "https://www.ebay.com/itm/940135246595?_skw=sealed+new+xbox+series+x+console&hash=itemdae46d6b03:g:s5sAAeSwzuNrDgGF",
+    "clusterMedian": 1184.0,
+    "spreadPct": -0.03,
+    "marginPct": -0.228,
+    "margin": -300.35,
     "signals": [],
     "sellerOk": true
   },
@@ -1170,37 +1111,14 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 99.9,
-      "feedbackCount": 35530
+      "feedbackCount": 35533
     },
     "itemWebUrl": "https://www.ebay.com/itm/137828946726?_skw=sealed+new+nintendo+switch+oled+console&hash=item20173ed326:g:mjEAAeSw0MdqyUp-",
-    "clusterMedian": 449.99,
-    "spreadPct": 0.002,
-    "marginPct": -0.227,
-    "margin": -111.18,
-    "signals": [],
-    "sellerOk": true
-  },
-  {
-    "id": "v1|257849822289|0",
-    "title": "Nintendo Switch OLED Zelda Tears of the Kingdom Factory Sealed US Release",
-    "category": "Consoles",
-    "price": 449.99,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": true,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 99.6,
-      "feedbackCount": 1673
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/257849822289?_skw=sealed+new+nintendo+switch+oled+console&hash=item3c090c0c51:g:kc4AAeSwPXdq9mWH",
-    "clusterMedian": 449.99,
+    "clusterMedian": 449.0,
     "spreadPct": 0.0,
     "marginPct": -0.228,
-    "margin": -112.25,
-    "signals": [
-      "best_offer"
-    ],
+    "margin": -112.04,
+    "signals": [],
     "sellerOk": true
   },
   {
@@ -1214,9 +1132,9 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 99.9,
-      "feedbackCount": 23406
+      "feedbackCount": 23408
     },
-    "itemWebUrl": "https://www.ebay.com/itm/198653394516?_skw=sealed+new+dewalt+drill+kit&hash=item2e40aa3e54:g:qOIAAeSwpEprAELO",
+    "itemWebUrl": "https://www.ebay.com/itm/198653394516?_skw=sealed+new+dewalt+drill+kit&hash=item2e40aa3e54:g:qOIAAeSwpEprAELO&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7k%2Bab7oMFJNe1ruyiajy%2FzipRsNcYZfQIO4leLn1fv00T0RsIRFlM0fX5P%2FWy5%2Fx6ExKy%2FA62bJV80hPnaKleu2tYqQizk6bov1t3dE6%2BdTfBnVyyk%2FuZQm3G1QmqcmRK3HnaG5T6wDk13Zko7b%2BmCTsKHZdhBj%2Fx7tfGe7e%2B9JvloHXbgOWP8ZUpp7YncdIWdmcjzC9zAAqxIrMUJFWcXtv%2B%2BgIoA00pZsa4ZJigUUwt7nTE1rtWuoP2%2FwTrWQvZ%2FdMEVRwMCSvgAYYHLjMgo1eOM0IHbdt9deIJ5Nz4gsr1mYAyexfRLX6gCrx8glFlk%3D",
     "clusterMedian": 292.5,
     "spreadPct": 0.026,
     "marginPct": -0.229,
@@ -1225,71 +1143,6 @@
       "best_offer"
     ],
     "sellerOk": true
-  },
-  {
-    "id": "v1|940135246595|0",
-    "title": "NEW Microsoft Xbox Series X Console 1TB SSD - Diablo IV Bundle *Factory Sealed*",
-    "category": "Consoles",
-    "price": 1229.0,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": false,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 100.0,
-      "feedbackCount": 261
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/940135246595?_skw=sealed+new+xbox+series+x+console&hash=itemdae46d6b03:g:s5sAAeSwzuNrDgGF",
-    "clusterMedian": 1189.0,
-    "spreadPct": -0.034,
-    "marginPct": -0.231,
-    "margin": -306.74,
-    "signals": [],
-    "sellerOk": true
-  },
-  {
-    "id": "v1|377707414702|0",
-    "title": "Apple AirPods Pro 3 Brand New Sealed + FREE SHIPPING",
-    "category": "Apple Accessories",
-    "price": 165.0,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": true,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 100.0,
-      "feedbackCount": 1
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/377707414702?_skw=sealed+new+airpods+pro&hash=item57f11dc4ae:g:T6sAAeSwOuRrFIUJ",
-    "clusterMedian": 177.5,
-    "spreadPct": 0.07,
-    "marginPct": -0.232,
-    "margin": -42.95,
-    "signals": [
-      "best_offer"
-    ],
-    "sellerOk": false
-  },
-  {
-    "id": "v1|165384653323|0",
-    "title": "Apple AirPods Pro NEW IN BOX SEALED",
-    "category": "Apple Accessories",
-    "price": 179.0,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": false,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 0.0,
-      "feedbackCount": 10
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/165384653323?_skw=sealed+new+airpods+pro&hash=item2681b18a0b:g:hdoAAOSwg0hiL9r~",
-    "clusterMedian": 189.5,
-    "spreadPct": 0.055,
-    "marginPct": -0.237,
-    "margin": -47.56,
-    "signals": [],
-    "sellerOk": false
   },
   {
     "id": "v1|358730146132|0",
@@ -1302,13 +1155,78 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 99.8,
-      "feedbackCount": 8697
+      "feedbackCount": 8698
     },
     "itemWebUrl": "https://www.ebay.com/itm/358730146132?_skw=sealed+new+dewalt+drill+kit&hash=item5385fba154:g:Gw8AAeSwgQJrAw5V",
     "clusterMedian": 270.0,
     "spreadPct": 0.02,
     "marginPct": -0.238,
     "margin": -69.67,
+    "signals": [],
+    "sellerOk": true
+  },
+  {
+    "id": "v1|327495835109|0",
+    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 New Sealed & FREE SHIP",
+    "category": "Consoles",
+    "price": 849.95,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": false,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 100.0,
+      "feedbackCount": 415
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/327495835109?_skw=sealed+new+sony+playstation+5+slim+console&hash=item4c4045dde5:g:6IQAAeSw0XhrFeeI",
+    "clusterMedian": 819.95,
+    "spreadPct": -0.037,
+    "marginPct": -0.239,
+    "margin": -220.34,
+    "signals": [],
+    "sellerOk": true
+  },
+  {
+    "id": "v1|840195175936|0",
+    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 New Sealed & FREE SHIP",
+    "category": "Consoles",
+    "price": 849.99,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": true,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 100.0,
+      "feedbackCount": 221
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/840195175936?_skw=sealed+new+sony+playstation+5+slim+console&hash=itemc39f88f600:g:AgAAAeSwF0JrFGwe&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7k%2Bf%2B3FMa0lwH8XkIgO%2BktRl4d6z7YfZVeTMWRN8t9gaNGeObpn1FBrioUKztQfPwf%2FjOrdedEobx91oUDUjwM8B1r6D%2BEFOKFbvV7FqKXkvlco44LmRbIvfY2Mn4HoJrwDFVVtxP4hrS%2BJHEtNAbqox8oKmTntoFUH3lA08HV5jQ%2B8T9gGNnxwBkn0l3qMjaiCe6fXoRs1Mfj6f%2BJ8tBizeHdlS%2FD3ss2MNgXzfkrKHt4KqBIWdX3zSopnDsWrkH62mMSN1Vgp7PJGpnBpNcU1eY75mWTu4UhXRDSwp%2BYT808YG%2FF%2BO0PlwxPEHn03aEcuvaSNzsKr7muBn7FxxLJm",
+    "clusterMedian": 819.95,
+    "spreadPct": -0.037,
+    "marginPct": -0.239,
+    "margin": -220.38,
+    "signals": [
+      "best_offer"
+    ],
+    "sellerOk": true
+  },
+  {
+    "id": "v1|168909784674|0",
+    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 New Sealed",
+    "category": "Consoles",
+    "price": 849.99,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": false,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 99.4,
+      "feedbackCount": 2799
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/168909784674?_skw=sealed+new+sony+playstation+5+slim+console&hash=item2753cec662:g:CA4AAeSwvE9rFeOp",
+    "clusterMedian": 820.0,
+    "spreadPct": -0.037,
+    "marginPct": -0.239,
+    "margin": -220.34,
     "signals": [],
     "sellerOk": true
   },
@@ -1323,9 +1241,9 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 99.8,
-      "feedbackCount": 198005
+      "feedbackCount": 198013
     },
-    "itemWebUrl": "https://www.ebay.com/itm/306278726037?_skw=sealed+new+milwaukee+tool+combo&hash=item474fa27995:g:UZ0AAeSwdTZoHai~&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7n0U1m%2BoCeR67MB531NP%2FdwsRGLLBF44iEnDZ8wG%2FZsFvCu5coCoH2FczNL07lIRf06wxN19W4JHUGYP9XgzpfoDy9J4Ko%2BJmCAiS5rFkQxD6Qkw8%2Bh4ExMm2JVfqCC%2FW9izRjhfa3WF0TZWUsEs%2BDxHgDprwEbGkbRhs%2FsJUB9PAuH6x5AMgrRlFlY43Me0Vl6VYEq8Wd0SzG%2BJu3Jg3rQQw3fMBc2lCnyUXS925jPeFiNVxUhqs9bblPdSxVkAGx6S2BrLzLxxOeAHHGREyw%2FPCnj6Z3bLYXXi0DSS1OdYXsiOfsUwcgEpvOHdScXcUo%3D",
+    "itemWebUrl": "https://www.ebay.com/itm/306278726037?_skw=sealed+new+milwaukee+tool+combo&hash=item474fa27995:g:UZ0AAeSwdTZoHai~&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7n0U1m%2BoCeR67MB531NP%2FdwsRGLLBF44iEnDZ8wG%2FZsFvCu5coCoH2FczNL07lIRf06wxN19W4JHUGYP9XgzpfoDy9J4Ko%2BJmCAiS5rFkQxD6Qkw8%2Bh4ExMm2JVfqCC%2FW%2F9iDK8mlmCgovXJq93X%2F8neGPIU0yGyqnt%2BwwvgbZhDjPFPQkNfNWcwDTnYETu3lvmtcO1hRZWn7ZRiqDezcVWIg%2FghCuG%2B96%2BvEIScMVZxjjBN4OBIBr2PaSnMNKHF%2BVW6HCyWMfkrz6HSJzBkiE8B9vFyZS0W5xjQGJswkm9K7UdwDDoQKmjWmXgE0Jt4UM%3D",
     "clusterMedian": 489.48,
     "spreadPct": -0.019,
     "marginPct": -0.24,
@@ -1420,27 +1338,6 @@
     "sellerOk": false
   },
   {
-    "id": "v1|377692406933|0",
-    "title": "KitchenAid Artisan 5-Quart Tilt-Back Head Stand Mixer Stainless Bowl Sealed",
-    "category": "Kitchen Appliances",
-    "price": 329.99,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": false,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 96.6,
-      "feedbackCount": 55
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/377692406933?_skw=sealed+new+kitchenaid+stand+mixer&hash=item57f038c495:g:WsQAAeSwyLNrDpuV",
-    "clusterMedian": 329.99,
-    "spreadPct": 0.0,
-    "marginPct": -0.242,
-    "margin": -87.65,
-    "signals": [],
-    "sellerOk": false
-  },
-  {
     "id": "v1|377692406932|0",
     "title": "KitchenAid Artisan 5-Quart Tilt-Back Head Stand Mixer Stainless Bowl Sealed",
     "category": "Kitchen Appliances",
@@ -1462,46 +1359,25 @@
     "sellerOk": false
   },
   {
-    "id": "v1|287784017854|0",
-    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 NEW Sealed - FAST SHIP",
-    "category": "Consoles",
-    "price": 849.0,
+    "id": "v1|377692406933|0",
+    "title": "KitchenAid Artisan 5-Quart Tilt-Back Head Stand Mixer Stainless Bowl Sealed",
+    "category": "Kitchen Appliances",
+    "price": 329.99,
     "condition": "New",
     "listingType": "Buy It Now",
     "bestOffer": false,
     "watchers": 0,
     "seller": {
-      "feedbackPct": 97.8,
-      "feedbackCount": 109
+      "feedbackPct": 96.6,
+      "feedbackCount": 55
     },
-    "itemWebUrl": "https://www.ebay.com/itm/287784017854?_skw=sealed+new+sony+playstation+5+slim+console&hash=item4301439fbe:g:XDcAAeSwamZrFe3q",
-    "clusterMedian": 814.97,
-    "spreadPct": -0.042,
-    "marginPct": -0.243,
-    "margin": -223.65,
+    "itemWebUrl": "https://www.ebay.com/itm/377692406933?_skw=sealed+new+kitchenaid+stand+mixer&hash=item57f038c495:g:WsQAAeSwyLNrDpuV",
+    "clusterMedian": 329.99,
+    "spreadPct": 0.0,
+    "marginPct": -0.242,
+    "margin": -87.65,
     "signals": [],
-    "sellerOk": true
-  },
-  {
-    "id": "v1|327495835109|0",
-    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 New Sealed & FREE SHIP",
-    "category": "Consoles",
-    "price": 849.95,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": false,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 100.0,
-      "feedbackCount": 414
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/327495835109?_skw=sealed+new+sony+playstation+5+slim+console&hash=item4c4045dde5:g:6IQAAeSw0XhrFeeI",
-    "clusterMedian": 814.97,
-    "spreadPct": -0.043,
-    "marginPct": -0.244,
-    "margin": -224.67,
-    "signals": [],
-    "sellerOk": true
+    "sellerOk": false
   },
   {
     "id": "v1|860185558445|0",
@@ -1514,7 +1390,7 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 99.8,
-      "feedbackCount": 20268
+      "feedbackCount": 20267
     },
     "itemWebUrl": "https://www.ebay.com/itm/860185558445?_skw=sealed+new+dewalt+drill+kit&hash=itemc8470dfdad:g:mrUAAeSwpH5rCzqB",
     "clusterMedian": 179.47,
@@ -1525,46 +1401,90 @@
     "sellerOk": true
   },
   {
-    "id": "v1|960260464019|0",
-    "title": "KitchenAid Artisan Series 5 Qt Tilt Head Stand Mixer 10 Speed Stainless Steel Bo",
-    "category": "Kitchen Appliances",
-    "price": 279.99,
+    "id": "v1|900152297678|0",
+    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 Sealed - SHIPS NOW \u2b50\ufe0f",
+    "category": "Consoles",
+    "price": 880.0,
     "condition": "New",
     "listingType": "Buy It Now",
-    "bestOffer": false,
+    "bestOffer": true,
     "watchers": 0,
     "seller": {
-      "feedbackPct": 94.7,
-      "feedbackCount": 218
+      "feedbackPct": 100.0,
+      "feedbackCount": 154
     },
-    "itemWebUrl": "https://www.ebay.com/itm/960260464019?_skw=sealed+new+kitchenaid+stand+mixer&hash=itemdf93fbdd93:g:qzEAAeSwCZ5rDpQh&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7n%2BideUld96m20T7wqW8bba64Zs%2B04VRHEYSaaTYu7XljgTSeZHSeUQADw5AIQX54zaJQ%2B1WB9lLMnlPhOJf8NqPC45AkRJgRQPUwdRhMzVnMmFgkjNgumikabbQeRBp%2BpvQQFGsdwCGxBYLX%2FGbC62QnBkhyY%2BQJrXJGYH%2BWNo7YkRvDkSHDRZ3hZXc5260wx6EcHCjqpaELvg623TRky1nVnl9g%2FnIXY9pZ0UCtwLxNfoVX5yW8ivyL%2FSA7zm4r%2FxidDbbLkjwfjbcbHHmU%2FowzrjDNQHEzmhYwTg1y8ejUsJvCTcjkJ5D6qn3ZKdBjQ%3D",
-    "clusterMedian": 279.99,
-    "spreadPct": 0.0,
-    "marginPct": -0.25,
-    "margin": -77.4,
-    "signals": [],
-    "sellerOk": false
+    "itemWebUrl": "https://www.ebay.com/itm/900152297678?_skw=sealed+new+sony+playstation+5+slim+console&hash=itemd1954208ce:g:PfcAAeSwvg1rEgiu&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7mzNE2wsCzmRQwYTQ%2BS%2FzKH9ff9FjCvrjuESBFjXhmKLFXts9D9vgrlS1W1VkoUEV6SG3MH3SeTgtvgIvXjtj%2Bq%2FONJ%2BLfkkEuNlUo7YhLxzcPhrTF%2F4viSOtYYFjqMNhytf6WYoOz0YvgSx89ZEUBHW28OhKsj6LKfTO6Xdts0p4%2BUkPNBy2HyMLVFhHWYMj81CFMVeCC17xjcGpQ5utiZL6rP20j6ymd4xfGbZsTQrGuXzWQXTPCUNS8jIUkR392Z%2BRWI40oI6QjT7UbjKqmhAq7evf5DaMzxKuiNn%2F8VnGKRPQ2%2BGbLisE%2BGqRrzRLCUFyLo2VeS%2FmVBQ4bqs6s8",
+    "clusterMedian": 839.99,
+    "spreadPct": -0.048,
+    "marginPct": -0.247,
+    "margin": -235.21,
+    "signals": [
+      "best_offer"
+    ],
+    "sellerOk": true
   },
   {
-    "id": "v1|960260464018|0",
-    "title": "KitchenAid Artisan Series 5 Qt Tilt Head Stand Mixer 10 Speed Stainless Steel Bo",
-    "category": "Kitchen Appliances",
-    "price": 279.99,
+    "id": "v1|117560181266|0",
+    "title": "Xbox Series X25 Limited Edition Console 25th Anniversary - Brand New Sealed",
+    "category": "Consoles",
+    "price": 1699.0,
     "condition": "New",
     "listingType": "Buy It Now",
     "bestOffer": false,
     "watchers": 0,
     "seller": {
-      "feedbackPct": 94.7,
-      "feedbackCount": 218
+      "feedbackPct": 100.0,
+      "feedbackCount": 761
     },
-    "itemWebUrl": "https://www.ebay.com/itm/960260464018?_skw=sealed+new+kitchenaid+stand+mixer&hash=itemdf93fbdd92:g:Ee8AAeSw2Q9rDpPh&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lf7tUsUpWVvBlIRK6O6vXKQalKD6OezHbI29HuiLSfzFV%2FuMrj2bBOX0fNU6Qgw2woERDSKXkECUURcQVrlzQ5iT4PlAmgXgRmm8A1JWdTT8ISgZwqkedc88XpSFzFK%2FxN6jXsgVR8zzg5cj8mIjbU%2BpW5fWcgcU4DHTfaEOnpZwj8LSEpqnDnqnjrWlZcr8eVv%2BYV8Su%2FYtuBdqMd2oa3RdzgOG7RLFeJilI%2Bqe1G52a%2BxKxYHavxKVYm2EfDpXzqRK1TLKFN36Vj3v%2FvrYx8uNkdMjN0INnbPViKSK0%2FjK6V1ACPuzWN0LVyFuD5hF0%3D",
-    "clusterMedian": 279.99,
-    "spreadPct": 0.0,
-    "marginPct": -0.25,
-    "margin": -77.4,
+    "itemWebUrl": "https://www.ebay.com/itm/117560181266?_skw=sealed+new+xbox+series+x+console&hash=item1b5f220212:g:mZEAAeSwCm5rFjfw",
+    "clusterMedian": 1599.5,
+    "spreadPct": -0.062,
+    "marginPct": -0.248,
+    "margin": -454.86,
     "signals": [],
-    "sellerOk": false
+    "sellerOk": true
+  },
+  {
+    "id": "v1|820437415569|0",
+    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 New Sealed SHIPS TODAY",
+    "category": "Consoles",
+    "price": 874.99,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": false,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 100.0,
+      "feedbackCount": 432
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/820437415569?_skw=sealed+new+sony+playstation+5+slim+console&hash=itembf05e17691:g:Lf4AAeSwqpJrD0Dw",
+    "clusterMedian": 829.95,
+    "spreadPct": -0.054,
+    "marginPct": -0.251,
+    "margin": -238.56,
+    "signals": [],
+    "sellerOk": true
+  },
+  {
+    "id": "v1|227617319524|0",
+    "title": "Xbox Series X X25 Special Edition 25th Anniversary Console NEW IN HAND SEALED",
+    "category": "Consoles",
+    "price": 1899.99,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": false,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 100.0,
+      "feedbackCount": 2562
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/227617319524?_skw=sealed+new+xbox+series+x+console&hash=item34ff0caa64:g:ep0AAeSwMbpq-zXZ",
+    "clusterMedian": 1774.95,
+    "spreadPct": -0.07,
+    "marginPct": -0.253,
+    "margin": -518.29,
+    "signals": [],
+    "sellerOk": true
   },
   {
     "id": "v1|407388205640|0",
@@ -1579,7 +1499,7 @@
       "feedbackPct": 99.8,
       "feedbackCount": 3582
     },
-    "itemWebUrl": "https://www.ebay.com/itm/407388205640?_skw=sealed+new+dewalt+drill+kit&hash=item5eda3ab248:g:6-cAAeSw9LJq65yC&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7l2eO0sxWVBaV2Yez2hqFVVPaAWm14MJAiT3oiJAzSy0wT9%2B3X9if4x7ZC6Oyp6AsQY2yxBinlLSZurGUlUdnIs%2Fk7UR%2FL9zgvAQ%2F8Pn0hcqJ1n4DkpGrx7TI8dAwMCt1Lq5iPibgBQhy%2BxJOhVuSdknKNcErN4dXEI9Drrx0HOZ28v0vClbxjo8%2FJFrQmTRxo8ePg4DrGDjz0Y6%2FoBAcLzfAIt3kxicigwVFfza0aLEG5Nbo10G28ItUk35fs39mH0ZWaYW%2Fw78GACwavb%2B8TJKRnW%2BU9htQSPvaVtG21%2BDQ8HLbfMhnRPQfeYP%2FzzlZk%3D",
+    "itemWebUrl": "https://www.ebay.com/itm/407388205640?_skw=sealed+new+dewalt+drill+kit&hash=item5eda3ab248:g:6-cAAeSw9LJq65yC&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7l2eO0sxWVBaV2Yez2hqFVVPaAWm14MJAiT3oiJAzSy0wT9%2B3X9if4x7ZC6Oyp6AsQY2yxBinlLSZurGUlUdnIs%2Fk7UR%2FL9zgvAQ%2F8Pn0hcqJ1n4DkpGrx7TI8dAwMCt1I%2FR62shRgB0nKm5xkPpsLvsuUVhDTYAhrhGjKGx5h%2BYz%2FbdH35d4r17vz7Emex8%2BQ9EdofzSot2EMnl5mA3dPfyUuUvIJpqC%2FMmxgNwydZIke3Zv90t1Zq0tQY8LgjnknJSPuYzIq7wGov41dnNCFQ6bgxX2Xn%2FnLf4sDZn%2Fzu%2BGjzUDPvPbNoeLo45%2BygVcM%3D",
     "clusterMedian": 270.0,
     "spreadPct": 0.0,
     "marginPct": -0.253,
@@ -1600,7 +1520,7 @@
       "feedbackPct": 96.6,
       "feedbackCount": 55
     },
-    "itemWebUrl": "https://www.ebay.com/itm/820248890910?_skw=sealed+new+milwaukee+tool+combo&hash=itembefaa4ce1e:g:1RYAAeSwJlJq06HU&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nIY0fek7gISi4kYUlAGw8F1WZcHd2OQv4Rd%2Fv1N3qwLi4Oa46Z5BvEGEgF1dncF4vvO8aVk0XCdZlfnW3aI5ehcohbSwCSQmw2vxAwLs8H8o6eHRh5oawQiXGFPCeAyGt%2FRxBy7Y2j1FvUZq4dATb5Qzi7aT4FhoSTHwWhWl3hmm3S6tQZ1GOrAHbYl4nvK3t3ZfIMMqw64hjQuzcK3bqyNgC1LxMu6WJNNMkBJguE911aPKvxlz3XIgTtWhhJJBqBY9wr%2Fy3jpc9uWNEKg3nybVHwiQseJBKYuSVK8axJx683v2HSoELXZFbtxrbxMh4%3D",
+    "itemWebUrl": "https://www.ebay.com/itm/820248890910?_skw=sealed+new+milwaukee+tool+combo&hash=itembefaa4ce1e:g:1RYAAeSwJlJq06HU&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nIY0fek7gISi4kYUlAGw8F1WZcHd2OQv4Rd%2Fv1N3qwLi4Oa46Z5BvEGEgF1dncF4vvO8aVk0XCdZlfnW3aI5ehcohbSwCSQmw2vxAwLs8H8o6eHRh5oawQiXGFPCeAyGske4l%2B13Pss6eKgg1bU2YeWpkd%2FcbMneboKwudjpQbsOjf%2Fkq6Vm11UUOGskWzeis9Szt3SuiyhK6Fy0R4eZSNssA3OqF9owk4Ego6xYIkg9CnRV7qSlyOA%2BLcPMxJ0yezfSL8U%2FgS6xWfDyiIwn28IFStthPI5un8fLudflxt4v1J7ma7wKg3b5FQTp5Dkzw%3D",
     "clusterMedian": 222.5,
     "spreadPct": 0.011,
     "marginPct": -0.257,
@@ -1611,26 +1531,24 @@
     "sellerOk": false
   },
   {
-    "id": "v1|128233543921|0",
-    "title": "Xbox Series X25 Limited Edition Console 25th Anniversary - Brand New, Sealed",
-    "category": "Consoles",
-    "price": 1679.0,
+    "id": "v1|960239479853|0",
+    "title": "BRAND NEW SEALED Apple AirPods Pro 3",
+    "category": "Apple Accessories",
+    "price": 174.99,
     "condition": "New",
     "listingType": "Buy It Now",
-    "bestOffer": true,
+    "bestOffer": false,
     "watchers": 0,
     "seller": {
-      "feedbackPct": 98.7,
-      "feedbackCount": 404
+      "feedbackPct": 99.4,
+      "feedbackCount": 1353
     },
-    "itemWebUrl": "https://www.ebay.com/itm/128233543921?_skw=sealed+new+xbox+series+x+console&hash=item1ddb5098f1:g:GR4AAeSwUb5rEwHd",
-    "clusterMedian": 1549.9,
-    "spreadPct": -0.083,
+    "itemWebUrl": "https://www.ebay.com/itm/960239479853?_skw=sealed+new+airpods+pro&hash=itemdf92bbac2d:g:Dg0AAeSw9mZrBgX-",
+    "clusterMedian": 180.0,
+    "spreadPct": 0.028,
     "marginPct": -0.263,
-    "margin": -476.51,
-    "signals": [
-      "best_offer"
-    ],
+    "margin": -51.51,
+    "signals": [],
     "sellerOk": true
   },
   {
@@ -1644,9 +1562,9 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 99.8,
-      "feedbackCount": 8697
+      "feedbackCount": 8698
     },
-    "itemWebUrl": "https://www.ebay.com/itm/820384483795?_skw=sealed+new+dewalt+drill+kit&hash=itembf02b9c9d3:g:GEUAAeSwNqlrAw5v&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mUhBxlcc3cYas%2FPEhsvuSrsgwIxsNCVn5yTsUYy%2BqyZZaEc99C8HkzGHobo5qpDdF%2F88VQ2gS0e12%2Bbo7haxvGlKUBsFBcQRhp5Cqc9njM%2FIe9OVjiIYBGKb2%2FYwlVeWRKDgi74l0TCXNx7%2B2l8DstjNU%2FjpvtCww4CUsNCQOp0BkdgX0TUC0vm6DcZz07nWK25eIfUgE2P1SyhPOwY5f55x4mgKYYoOpPjqJcVOt87BZR2rUubcSSiBf5dUd7uiOWC3mO0sKecu%2BUnBlDWgi0Qdnn5lsn78U%2BU92pR761EfPWcJYx6ZGdELJuYuGTbmQ%3D",
+    "itemWebUrl": "https://www.ebay.com/itm/820384483795?_skw=sealed+new+dewalt+drill+kit&hash=itembf02b9c9d3:g:GEUAAeSwNqlrAw5v&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mUhBxlcc3cYas%2FPEhsvuSrsgwIxsNCVn5yTsUYy%2BqyZZaEc99C8HkzGHobo5qpDdF%2F88VQ2gS0e12%2Bbo7haxvGlKUBsFBcQRhp5Cqc9njM%2FIe9OVjiIYBGKb2%2FYwlVeWQar%2FBZs19sVWOkBEOgCQwG5E%2FkxSA6OdgjXelxXmYR4VUehUB4fWJbh7EqPfgAGh1d5%2B4XXB7go9nOII7hDDLcKCUXpP83obL22GomtNn7v220RDVtyF6B%2Bn%2B3BN73eu30xLJ0h4jZ9XoM%2FrSKFHtQI2o0Gw%2BptZoNEps0vkNR%2BVK4b%2FZKS6GjrOyjbrtxXaA%3D",
     "clusterMedian": 292.5,
     "spreadPct": -0.026,
     "marginPct": -0.266,
@@ -1697,6 +1615,29 @@
     "sellerOk": false
   },
   {
+    "id": "v1|960262711930|0",
+    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 New Sealed",
+    "category": "Consoles",
+    "price": 889.99,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": true,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 98.4,
+      "feedbackCount": 1488
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/960262711930?_skw=sealed+new+sony+playstation+5+slim+console&hash=itemdf941e2a7a:g:zHYAAeSwffVrD1c1&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7mJAl%2Bueu%2FKAvzar7f%2FrwcFV6JQBlPZMYkiSaceiHiXzD50h%2BNe6MpeQEoit8%2BiTYuoIp0c6zB1KHVe%2FVYcWBn4%2ByyrX9xct7zi57Vt98FaYIH%2BRy4ZI1Dbc6zOEc9OMn0dXnoYBBsVsPFaepOSdNZ7ulXCJnUjsFTSrC0uOB5BK2hw7Y%2Frbf8chAh7yxDT69MUQBCeJDkx6jX5K2dE7uY6wpupXSN33NOA2I%2FxLbYHSdFMgn2i%2Fqxp%2F2dIGsU1MTqyAMpo8mf9bmsgTqsNgZOqCtX1Fep0DWOKuuwc7oWrWjqJNevojD%2FBCTI9zJFoNzb2tlluNMtafaTBdR%2Bo4yFr",
+    "clusterMedian": 820.0,
+    "spreadPct": -0.085,
+    "marginPct": -0.273,
+    "margin": -263.34,
+    "signals": [
+      "best_offer"
+    ],
+    "sellerOk": true
+  },
+  {
     "id": "v1|880126846064|0",
     "title": "Milwaukee 3692-22CT M18 Compact Brushless 2-Tool Combo Kit - New! Sealed!",
     "category": "Power Tools",
@@ -1720,23 +1661,67 @@
     "sellerOk": true
   },
   {
-    "id": "v1|960239479853|0",
-    "title": "BRAND NEW SEALED Apple AirPods Pro 3",
+    "id": "v1|373904364881|0",
+    "title": "Apple Airpods Pro New in Box (Sealed)",
     "category": "Apple Accessories",
-    "price": 174.99,
+    "price": 200.0,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": true,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 0.0,
+      "feedbackCount": 1
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/373904364881?_skw=sealed+new+airpods+pro&hash=item570e6fd551:g:v60AAOSwl6dh6Ow1",
+    "clusterMedian": 200.0,
+    "spreadPct": 0.0,
+    "marginPct": -0.274,
+    "margin": -61.0,
+    "signals": [
+      "best_offer"
+    ],
+    "sellerOk": false
+  },
+  {
+    "id": "v1|820445368101|0",
+    "title": "Sony PlayStation 5 PS5 Slim Disc Edition Console 1TB Brand New Sealed",
+    "category": "Consoles",
+    "price": 974.99,
     "condition": "New",
     "listingType": "Buy It Now",
     "bestOffer": false,
     "watchers": 0,
     "seller": {
-      "feedbackPct": 99.4,
-      "feedbackCount": 1353
+      "feedbackPct": 99.2,
+      "feedbackCount": 265
     },
-    "itemWebUrl": "https://www.ebay.com/itm/960239479853?_skw=sealed+new+airpods+pro&hash=itemdf92bbac2d:g:Dg0AAeSw9mZrBgX-",
-    "clusterMedian": 177.5,
-    "spreadPct": 0.014,
-    "marginPct": -0.274,
-    "margin": -53.69,
+    "itemWebUrl": "https://www.ebay.com/itm/820445368101?_skw=sealed+new+sony+playstation+5+slim+console&hash=itembf065acf25:g:xuUAAeSwwv9rFbHz",
+    "clusterMedian": 889.99,
+    "spreadPct": -0.096,
+    "marginPct": -0.278,
+    "margin": -293.82,
+    "signals": [],
+    "sellerOk": true
+  },
+  {
+    "id": "v1|940144648707|0",
+    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 New Sealed & FREE SHIP",
+    "category": "Consoles",
+    "price": 899.99,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": false,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 99.9,
+      "feedbackCount": 5515
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/940144648707?_skw=sealed+new+sony+playstation+5+slim+console&hash=itemdae4fce203:g:GOkAAeSwgpdrErLj",
+    "clusterMedian": 819.95,
+    "spreadPct": -0.098,
+    "marginPct": -0.281,
+    "margin": -274.13,
     "signals": [],
     "sellerOk": true
   },
@@ -1762,6 +1747,29 @@
     "sellerOk": true
   },
   {
+    "id": "v1|227614834808|0",
+    "title": "Apple AirPods Pro 3 - sealed",
+    "category": "Apple Accessories",
+    "price": 180.0,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": true,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 100.0,
+      "feedbackCount": 147
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/227614834808?_skw=sealed+new+airpods+pro&hash=item34fee6c078:g:KfgAAeSwIkNq-R9X",
+    "clusterMedian": 180.0,
+    "spreadPct": 0.0,
+    "marginPct": -0.282,
+    "margin": -56.9,
+    "signals": [
+      "best_offer"
+    ],
+    "sellerOk": true
+  },
+  {
     "id": "v1|920214935754|0",
     "title": "Microsoft Xbox Series X 25th Anniversary 1TB Green Console FACTORY SEALED",
     "category": "Consoles",
@@ -1772,7 +1780,7 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 99.4,
-      "feedbackCount": 218
+      "feedbackCount": 219
     },
     "itemWebUrl": "https://www.ebay.com/itm/920214935754?_skw=sealed+new+xbox+series+x+console&hash=itemd6411598ca:g:aUoAAeSwWJFrEcOw",
     "clusterMedian": 1700.0,
@@ -1795,7 +1803,7 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 99.2,
-      "feedbackCount": 6731
+      "feedbackCount": 6732
     },
     "itemWebUrl": "https://www.ebay.com/itm/377511439297?_skw=sealed+new+dewalt+drill+kit&hash=item57e56f6bc1:g:fnUAAeSwMXRqsHly",
     "clusterMedian": 146.0,
@@ -1808,71 +1816,25 @@
     "sellerOk": true
   },
   {
-    "id": "v1|940144648707|0",
-    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 New Sealed & FREE SHIP",
-    "category": "Consoles",
-    "price": 899.99,
+    "id": "v1|398263660178|0",
+    "title": "Apple AirPods Pro 3 NEW Sealed",
+    "category": "Apple Accessories",
+    "price": 185.0,
     "condition": "New",
     "listingType": "Buy It Now",
     "bestOffer": false,
     "watchers": 0,
     "seller": {
-      "feedbackPct": 99.9,
-      "feedbackCount": 5515
+      "feedbackPct": 100.0,
+      "feedbackCount": 1
     },
-    "itemWebUrl": "https://www.ebay.com/itm/940144648707?_skw=sealed+new+sony+playstation+5+slim+console&hash=itemdae4fce203:g:GOkAAeSwgpdrErLj",
-    "clusterMedian": 814.97,
-    "spreadPct": -0.104,
-    "marginPct": -0.285,
-    "margin": -278.47,
+    "itemWebUrl": "https://www.ebay.com/itm/398263660178?_skw=sealed+new+airpods+pro&hash=item5cba5d2e92:g:SYEAAeSwqXxqd048",
+    "clusterMedian": 180.0,
+    "spreadPct": -0.028,
+    "marginPct": -0.301,
+    "margin": -62.28,
     "signals": [],
-    "sellerOk": true
-  },
-  {
-    "id": "v1|227614834808|0",
-    "title": "Apple AirPods Pro 3 - sealed",
-    "category": "Apple Accessories",
-    "price": 180.0,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": true,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 100.0,
-      "feedbackCount": 147
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/227614834808?_skw=sealed+new+airpods+pro&hash=item34fee6c078:g:KfgAAeSwIkNq-R9X",
-    "clusterMedian": 177.5,
-    "spreadPct": -0.014,
-    "marginPct": -0.293,
-    "margin": -59.08,
-    "signals": [
-      "best_offer"
-    ],
-    "sellerOk": true
-  },
-  {
-    "id": "v1|227650164393|0",
-    "title": "Sony PlayStation 5 Slim Digital\u00a0Edition 825GB Console PS5 New Sealed IN HAND",
-    "category": "Consoles",
-    "price": 1000.0,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": true,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 100.0,
-      "feedbackCount": 240
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/227650164393?_skw=sealed+new+sony+playstation+5+slim+console&hash=item350101d6a9:g:MdAAAeSwId1rFf5t",
-    "clusterMedian": 880.0,
-    "spreadPct": -0.136,
-    "marginPct": -0.304,
-    "margin": -329.4,
-    "signals": [
-      "best_offer"
-    ],
-    "sellerOk": true
+    "sellerOk": false
   },
   {
     "id": "v1|960224075436|0",
@@ -1887,34 +1849,11 @@
       "feedbackPct": 100.0,
       "feedbackCount": 4
     },
-    "itemWebUrl": "https://www.ebay.com/itm/960224075436?_skw=sealed+new+milwaukee+tool+combo&hash=itemdf91d09eac:g:vC4AAeSw0w9rASID&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7n4WgmR%2FcTFqhnv%2F%2BbVc%2FDS09iltakom3W0qlT5muvN%2Fq6OEm%2BOLvpeW4Z%2BDUdpjbwNeOMtB%2BJsgS7JwqnVqb4mbVNW%2FD7ENpcLTGLXzaPlZvKS8YQtJ4D9rTS9rBM%2B2j6kn%2FlQQLjl6v412HOI%2FfDmFlYGMeBkmT3XQcNONuP54tNaMhmhPCsjk1Eb3u2LNVdGBTbAWSkzvptSR2x6Z%2FaCj%2BA05HF%2BA%2Fcc8KHav%2B%2FyL39InpWRh9pBFPIvMJ5HiuS6PZY4xZ7Meu8YJiiBZ72iYiGjlyP%2F2gYAvcGyLdfY8iKGo17KMOzlVUD6Ej01feM%3D",
+    "itemWebUrl": "https://www.ebay.com/itm/960224075436?_skw=sealed+new+milwaukee+tool+combo&hash=itemdf91d09eac:g:vC4AAeSw0w9rASID&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7n4WgmR%2FcTFqhnv%2F%2BbVc%2FDS09iltakom3W0qlT5muvN%2Fq6OEm%2BOLvpeW4Z%2BDUdpjbwNeOMtB%2BJsgS7JwqnVqb4mbVNW%2FD7ENpcLTGLXzaPlZvKS8YQtJ4D9rTS9rBM%2B2j4%2F6aAhiIrl1Hk3YFUx1U9r37AY4h0IM6qseM1O%2Bj66bIo%2Fa1qMLOK0EhNbVmtiTg6emvsxcid3afwuJQ5KPrO2xhEt5ug%2BECsTcBF%2FyLfUtxBQ4LiCGVNy%2FVJqXnbqgq3NGBh5olplVerGvYt44e25M%2BIHlcSXU5iVQKbnhq7pwa0hfjKJZp%2Fm7fils%2F9XuWQ%3D",
     "clusterMedian": 1049.99,
     "spreadPct": -0.143,
     "marginPct": -0.305,
     "margin": -396.5,
-    "signals": [
-      "best_offer"
-    ],
-    "sellerOk": false
-  },
-  {
-    "id": "v1|373904364881|0",
-    "title": "Apple Airpods Pro New in Box (Sealed)",
-    "category": "Apple Accessories",
-    "price": 200.0,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": true,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 0.0,
-      "feedbackCount": 1
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/373904364881?_skw=sealed+new+airpods+pro&hash=item570e6fd551:g:v60AAOSwl6dh6Ow1",
-    "clusterMedian": 189.5,
-    "spreadPct": -0.055,
-    "marginPct": -0.315,
-    "margin": -70.13,
     "signals": [
       "best_offer"
     ],
@@ -1996,11 +1935,34 @@
       "feedbackPct": 100.0,
       "feedbackCount": 334
     },
-    "itemWebUrl": "https://www.ebay.com/itm/406993720428?_skw=sealed+new+dewalt+drill+kit&hash=item5ec2b7546c:g:UYcAAeSw5BlqKxVl",
+    "itemWebUrl": "https://www.ebay.com/itm/406993720428?_skw=sealed+new+dewalt+drill+kit&hash=item5ec2b7546c:g:UYcAAeSw5BlqKxVl&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kMbpqazXaNcDZul7VF%2BgNvMeBkrQjlCjUoAmBZIYQfr5rbpNxNdYhSavPgshphHSIEhtE632xetO%2BUMkSRAxwFap1JvbqyEqfMQega7DGx2qmQ7IzxPNYf2zuqJrXAcailVPw1Su71uVuKGcS3WzamN1KFLA3ZPwIivjRkrwyVBS1bwaHyrT4b7m6LjYz5RCHTuoAptUaQ9jPOw%2BCbNa37ZLA96Vu82UdZoe7PXIquGYxJQg2seQaEtpOcr7OA4oNzpUfbuVwC7GQrmLhOooSSr6noybkOt81z2UQT1Nb9QekQB5J3GlRt37T3%2BJqbdbI%3D",
     "clusterMedian": 146.0,
     "spreadPct": -0.027,
     "marginPct": -0.32,
     "margin": -54.23,
+    "signals": [
+      "best_offer"
+    ],
+    "sellerOk": true
+  },
+  {
+    "id": "v1|940150694197|0",
+    "title": "Xbox Series X X25 Special Edition 25th Anniversary Console NEW IN HAND SEALED",
+    "category": "Consoles",
+    "price": 2101.0,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": true,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 98.4,
+      "feedbackCount": 909
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/940150694197?_skw=sealed+new+xbox+series+x+console&hash=itemdae5592135:g:ogoAAeSwpkprFi5P",
+    "clusterMedian": 1774.95,
+    "spreadPct": -0.184,
+    "marginPct": -0.324,
+    "margin": -734.37,
     "signals": [
       "best_offer"
     ],
@@ -2049,44 +2011,44 @@
     "sellerOk": true
   },
   {
-    "id": "v1|377690574881|0",
-    "title": "Apple AirPods Pro 3 White Wireless Bluetooth In-Ear Earbuds w/ Charging Case",
-    "category": "Apple Accessories",
-    "price": 100.0,
+    "id": "v1|267120381924|0",
+    "title": "Nintendo Switch OLED Pok\u00e9mon Scarlet & Violet Edition - NEW SEALED - US Edition",
+    "category": "Consoles",
+    "price": 663.95,
     "condition": "New",
     "listingType": "Buy It Now",
     "bestOffer": false,
     "watchers": 0,
     "seller": {
       "feedbackPct": 100.0,
-      "feedbackCount": 8
+      "feedbackCount": 974
     },
-    "itemWebUrl": "https://www.ebay.com/itm/377690574881?_skw=sealed+new+airpods+pro&hash=item57f01cd021:g:r9cAAeSwHwlrCSlT&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kahjictSupJKxIaNaAZlrnaD9FC52503SGWXBVFcD5Jyzr1gl2h%2Fahzj5bEel0yCp08tK%2FP4f3ptoJEEt9rEKpurizHoZxOHBsTM6%2FtOkxksOhAbM2aku2hOLTB2xbbDk6AjHbsjdcRUnJWQlCjfWsMY7yap8LtSZs2LsaEhuuP5S%2BKAOqlj3N3vdYd61jhyv9i38Yr33xx8EPmlHH0p8k4V9bIofD1REwzXEqdGBAKrskTs9RliKAtEeQv81IbfTCWTKBSLJUMEqWAT1g2cplkmAC3b3DxaVHyoRiika2sA%3D%3D",
-    "clusterMedian": 100.0,
-    "spreadPct": 0.0,
-    "marginPct": -0.351,
-    "margin": -40.5,
+    "itemWebUrl": "https://www.ebay.com/itm/267120381924?_skw=sealed+new+nintendo+switch+oled+console&hash=item3e319d8fe4:g:ShEAAOSwE3tngEgR",
+    "clusterMedian": 556.98,
+    "spreadPct": -0.192,
+    "marginPct": -0.345,
+    "margin": -249.18,
     "signals": [],
-    "sellerOk": false
+    "sellerOk": true
   },
   {
-    "id": "v1|168893042225|0",
-    "title": "Apple AirPods Pro 3 White Bluetooth Wireless In-Ear Earbuds w/ Charging Case",
+    "id": "v1|128072092954|0",
+    "title": "Apple AirPods Pro 3 \u2013 Brand New Sealed",
     "category": "Apple Accessories",
-    "price": 100.0,
+    "price": 199.0,
     "condition": "New",
     "listingType": "Buy It Now",
     "bestOffer": false,
     "watchers": 0,
     "seller": {
-      "feedbackPct": 81.8,
-      "feedbackCount": 12
+      "feedbackPct": 100.0,
+      "feedbackCount": 10
     },
-    "itemWebUrl": "https://www.ebay.com/itm/168893042225?_skw=sealed+new+airpods+pro&hash=item2752cf4e31:g:8aIAAeSwusdrDUU~&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7l6cEr1IKrD%2BaS71CXJMScERBM9gPfLjeVe%2BKnWKHeRkYHeCnYAfuvTEvNNtRkgJkiwEeKvI9FvMAI0Kn77%2F4S41eoF%2Fhl6F6JK0a3J3kj%2BaffZYFWh2W2p3J0mnOOvvzzLJY14IHknFDayxE8qUyfxl3WfaGItPHkyGgMhV9aU%2FTODIbBUgqbO3avRMIpYW%2FI63HSKH%2Be2RH2TA3epvDjuhP4HyLyTmGaw55r8%2BJ5Np0Gbw6jY17RwR70qMstaRQo%2F6%2Bc6K9dtlWgVDfAHu0hQqneySdDF01nOIBNmDlRmZ9yiQkVFXDGsA9wvbyOTsG8%3D",
-    "clusterMedian": 100.0,
-    "spreadPct": 0.0,
-    "marginPct": -0.351,
-    "margin": -40.5,
+    "itemWebUrl": "https://www.ebay.com/itm/128072092954?_skw=sealed+new+airpods+pro&hash=item1dd1b10d1a:g:gSQAAeSwP-RqoXo2",
+    "clusterMedian": 180.0,
+    "spreadPct": -0.106,
+    "marginPct": -0.348,
+    "margin": -77.32,
     "signals": [],
     "sellerOk": false
   },
@@ -2137,27 +2099,6 @@
     "sellerOk": false
   },
   {
-    "id": "v1|128072092954|0",
-    "title": "Apple AirPods Pro 3 \u2013 Brand New Sealed",
-    "category": "Apple Accessories",
-    "price": 199.0,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": false,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 100.0,
-      "feedbackCount": 10
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/128072092954?_skw=sealed+new+airpods+pro&hash=item1dd1b10d1a:g:gSQAAeSwP-RqoXo2",
-    "clusterMedian": 177.5,
-    "spreadPct": -0.121,
-    "marginPct": -0.358,
-    "margin": -79.5,
-    "signals": [],
-    "sellerOk": false
-  },
-  {
     "id": "v1|940143636460|0",
     "title": "DEWALT NEW GENUINE 20V XR 3-Speed Hammer Drill & Impact Combo Kit (DCK2101QQ2)",
     "category": "Power Tools",
@@ -2192,10 +2133,10 @@
       "feedbackCount": 2
     },
     "itemWebUrl": "https://www.ebay.com/itm/304182919553?_skw=sealed+new+airpods+pro&hash=item46d2b70181:g:zgUAAOSw~9phVi0x",
-    "clusterMedian": 189.5,
-    "spreadPct": -0.24,
-    "marginPct": -0.413,
-    "margin": -107.76,
+    "clusterMedian": 200.0,
+    "spreadPct": -0.175,
+    "marginPct": -0.378,
+    "margin": -98.62,
     "signals": [
       "best_offer"
     ],
@@ -2212,7 +2153,7 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 99.7,
-      "feedbackCount": 127151
+      "feedbackCount": 127154
     },
     "itemWebUrl": "https://www.ebay.com/itm/278387934658?_skw=sealed+new+milwaukee+tool+combo&hash=item40d136c5c2:g:RJYAAeSw1rBrDgp-",
     "clusterMedian": 780.5,
@@ -2220,53 +2161,6 @@
     "marginPct": -0.42,
     "margin": -482.61,
     "signals": [],
-    "sellerOk": true
-  },
-  {
-    "id": "v1|840129925734|0",
-    "title": "Xbox Series X Special Edition 25th Anniversary Console X25 NEW SEALED IN HAND",
-    "category": "Consoles",
-    "price": 2849.99,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": true,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 100.0,
-      "feedbackCount": 339
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/840129925734?_skw=sealed+new+xbox+series+x+console&hash=itemc39ba55266:g:MfwAAeSw69Rq-TZL",
-    "clusterMedian": 1899.99,
-    "spreadPct": -0.5,
-    "marginPct": -0.466,
-    "margin": -1430.75,
-    "signals": [
-      "best_offer"
-    ],
-    "sellerOk": true
-  },
-  {
-    "id": "v1|128180366982|0",
-    "title": "KitchenAid Stand Mixer Attachment KSMVSA Fresh Prep Slicer/Shredder-NEW SEALED",
-    "category": "Kitchen Appliances",
-    "price": 39.99,
-    "condition": "New",
-    "listingType": "Buy It Now",
-    "bestOffer": true,
-    "watchers": 0,
-    "seller": {
-      "feedbackPct": 99.6,
-      "feedbackCount": 453
-    },
-    "itemWebUrl": "https://www.ebay.com/itm/128180366982?_skw=sealed+new+kitchenaid+stand+mixer&hash=item1dd8252e86:g:4nsAAeSwMixq7qpD",
-    "clusterMedian": 44.99,
-    "spreadPct": 0.111,
-    "marginPct": -0.468,
-    "margin": -23.85,
-    "signals": [
-      "below_cluster",
-      "best_offer"
-    ],
     "sellerOk": true
   },
   {
@@ -2293,23 +2187,46 @@
     "sellerOk": true
   },
   {
-    "id": "v1|307273318047|0",
-    "title": "KitchenAid Stand Mixer Attachment: Fresh Prep Slicer/Shredder KSMVSA(New Sealed)",
+    "id": "v1|128237670606|0",
+    "title": "KitchenAid Stand Mixer Attachment KSMVSA Fresh Prep Slicer/Shredder-NEW SEALED",
     "category": "Kitchen Appliances",
-    "price": 49.99,
+    "price": 35.99,
     "condition": "New",
     "listingType": "Buy It Now",
     "bestOffer": true,
     "watchers": 0,
     "seller": {
-      "feedbackPct": 99.8,
-      "feedbackCount": 3583
+      "feedbackPct": 99.6,
+      "feedbackCount": 453
     },
-    "itemWebUrl": "https://www.ebay.com/itm/307273318047?_skw=sealed+new+kitchenaid+stand+mixer&hash=item478aeabe9f:g:SHIAAeSw~Bxq8PKT",
-    "clusterMedian": 44.99,
-    "spreadPct": -0.111,
-    "marginPct": -0.56,
-    "margin": -34.6,
+    "itemWebUrl": "https://www.ebay.com/itm/128237670606?_skw=sealed+new+kitchenaid+stand+mixer&hash=item1ddb8f90ce:g:4nsAAeSwMixq7qpD",
+    "clusterMedian": 39.0,
+    "spreadPct": 0.077,
+    "marginPct": -0.53,
+    "margin": -24.76,
+    "signals": [
+      "best_offer"
+    ],
+    "sellerOk": true
+  },
+  {
+    "id": "v1|198691269202|0",
+    "title": "KitchenAid KSMVSA Fresh Prep Slicer Shredder Attachment Stand Mixer - New Sealed",
+    "category": "Kitchen Appliances",
+    "price": 39.0,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": true,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 99.9,
+      "feedbackCount": 3565
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/198691269202?_skw=sealed+new+kitchenaid+stand+mixer&hash=item2e42ec2a52:g:X2MAAeSwkhlqxEPK",
+    "clusterMedian": 39.0,
+    "spreadPct": 0.0,
+    "marginPct": -0.561,
+    "margin": -27.99,
     "signals": [
       "best_offer"
     ],
@@ -2337,6 +2254,29 @@
     "sellerOk": true
   },
   {
+    "id": "v1|307273318047|0",
+    "title": "KitchenAid Stand Mixer Attachment: Fresh Prep Slicer/Shredder KSMVSA(New Sealed)",
+    "category": "Kitchen Appliances",
+    "price": 49.99,
+    "condition": "New",
+    "listingType": "Buy It Now",
+    "bestOffer": true,
+    "watchers": 0,
+    "seller": {
+      "feedbackPct": 99.8,
+      "feedbackCount": 3583
+    },
+    "itemWebUrl": "https://www.ebay.com/itm/307273318047?_skw=sealed+new+kitchenaid+stand+mixer&hash=item478aeabe9f:g:SHIAAeSw~Bxq8PKT",
+    "clusterMedian": 39.0,
+    "spreadPct": -0.282,
+    "marginPct": -0.645,
+    "margin": -39.81,
+    "signals": [
+      "best_offer"
+    ],
+    "sellerOk": true
+  },
+  {
     "id": "v1|267859294234|0",
     "title": "Nintendo Switch OLED Zelda Tears of the Kingdom Factory Sealed US Release",
     "category": "Consoles",
@@ -2350,10 +2290,10 @@
       "feedbackCount": 471
     },
     "itemWebUrl": "https://www.ebay.com/itm/267859294234?_skw=sealed+new+nintendo+switch+oled+console&hash=item3e5da8781a:g:u0wAAeSwO31rDgCw",
-    "clusterMedian": 449.99,
-    "spreadPct": -1.222,
+    "clusterMedian": 449.0,
+    "spreadPct": -1.227,
     "marginPct": -0.65,
-    "margin": -703.51,
+    "margin": -704.37,
     "signals": [],
     "sellerOk": true
   },
@@ -2368,7 +2308,7 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 100.0,
-      "feedbackCount": 1893
+      "feedbackCount": 1897
     },
     "itemWebUrl": "https://www.ebay.com/itm/840082328478?_skw=sealed+new+kitchenaid+stand+mixer&hash=itemc398cf0b9e:g:4y8AAeSwxPZq54Sf",
     "clusterMedian": 36.0,
@@ -2391,7 +2331,7 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 99.9,
-      "feedbackCount": 5307
+      "feedbackCount": 5308
     },
     "itemWebUrl": "https://www.ebay.com/itm/206634840367?_skw=sealed+new+instant+pot&hash=item301c65712f:g:OT0AAeSwv4pq1Dwk",
     "clusterMedian": 9.69,
@@ -2412,7 +2352,7 @@
     "watchers": 0,
     "seller": {
       "feedbackPct": 100.0,
-      "feedbackCount": 1153
+      "feedbackCount": 1161
     },
     "itemWebUrl": "https://www.ebay.com/itm/237143755993?_skw=sealed+new+instant+pot&hash=item3736de8cd9:g:hqMAAeSwK9Nq3jLU",
     "clusterMedian": 9.69,
